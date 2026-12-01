@@ -42,5 +42,13 @@
   "sidebar.docs.category.Plugins": {
     "message": "Plugins",
     "description": "The label for category 'Plugins' in sidebar 'docs'"
+  },
+  "sidebar.docs.category.How-to guides": {
+    "message": "Guides pratiques",
+    "description": "The label for category 'How-to guides' in sidebar 'docs'"
+  },
+  "sidebar.docs.category.Releases": {
+    "message": "Versions",
+    "description": "The label for category 'Releases' in sidebar 'docs'"
   }
 }

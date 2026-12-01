@@ -43,6 +43,29 @@ const sidebars = {
     },
     {
       type: 'category',
+      label: 'How-to guides',
+      link: {type: 'doc', id: 'tutorials/index'},
+      items: [
+        'tutorials/dashboard',
+        'tutorials/lists-and-columns',
+        'tutorials/advanced-search',
+        'tutorials/files-and-media',
+        'tutorials/reviews-and-votes',
+        'tutorials/import-export',
+        'tutorials/batch-and-author-limits',
+        'tutorials/address-and-phone-fields',
+      ],
+    },
+    {
+      type: 'category',
+      label: 'Releases',
+      link: {type: 'doc', id: 'releases/index'},
+      items: [
+        'releases/5-3',
+      ],
+    },
+    {
+      type: 'category',
       label: 'API',
       items: ['api/index', 'api/webservices', 'api/endpoints', 'api/mcp', 'api/php'],
     },
