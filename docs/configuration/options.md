@@ -6,15 +6,16 @@ sidebar_position: 2
 
 The **Options** screen is the main configuration page of FLEXIcontent. Open it from **Components → FLEXIcontent → Options** in the Joomla! administrator.
 
-It is organised into three sub-tabs:
+It is organised into four sub-tabs:
 
 | Tab | Contents |
 | --- | --- |
-| Basic | Text search, multi-language, mobile devices |
+| Basic | Text search, multi-language and machine translation, mobile devices |
 | CSS styles | Form element heights, page reloading |
 | Advanced | Browser frameworks, performance, usage / debug |
+| Workflow | Publication states, notifications, reviews, comments, collaboration and expiry emails |
 
-:::info Source
+:::info[Source]
 This page is generated from `admin/config.xml` (fieldset `component`) and the `en-GB.com_flexicontent.ini` language file of FLEXIcontent 5.x.
 :::
 
@@ -41,6 +42,23 @@ This page is generated from `admin/config.xml` (fieldset `component`) and the `e
 | --- | --- | --- | --- |
 | **Translation method**<br />`flexi_fish` | Native translations translate items fully (ALL fields), by associating multiple content items each of different language, that translate the same content. If you use Falang option (single content item), the custom fields will not be translatable | `0` = Native<br />`1` = Native and Falang | `0` (Native) |
 | **Edit inline**<br />`editjf_translations` | You can edit Falang item translations using the --item edit form--. **NOTE:** (a) this will allow to edit fields: title, alias, description, metadesc, metakey (other Falang fields like: attributes and publish_up/publish_down will be forced to common values) (b) A warning will be displayed if you disable this option but Falang Translations are detected. **NOTE:** It is recommended that you use the native translation method for items, and use falang for other parts of the website. | `0` = No<br />`1` = No, disable warning<br />`2` = Yes | `0` (No) |
+
+### Machine translation
+
+Added after 5.5. These options are used by item and review translation, and by the Comments / Questions field.
+
+| Option | Description | Values | Default |
+| --- | --- | --- | --- |
+| **Translation engine**<br />`translation_engine` | Main translation service. `None` keeps translation manual. | `''` = None (manual)<br />`deepl` = DeepL<br />`google` = Google Translate<br />`openai` = OpenAI<br />`anthropic` = Anthropic | `''` |
+| **Rotation**<br />`translation_rotation` | Use extra API keys of a service, or move to the next enabled service after the last key. | `0` = No<br />`1` = Keys within a service<br />`2` = All enabled services | `0` |
+| **Preserve HTML formatting**<br />`translation_preserve_html` | Keep HTML tags in place; plain text such as reviews keeps its line breaks. | `0` = No<br />`1` = Yes | `1` (Yes) |
+| **Use DeepL / Google Translate**<br />`translation_deepl_on`, `translation_google_on` | Enable a service without removing its keys. | `0` = No<br />`1` = Yes | `1` |
+| **DeepL / Google API key and extra keys**<br />`translation_deepl_key`, `translation_deepl_keys`, `translation_google_key`, `translation_google_keys` | API credentials. Keys are checked when the settings open and while they are typed. | — | — |
+| **Use OpenAI / Anthropic**<br />`translation_openai_on`, `translation_anthropic_on` | Language-model translation; these services take no part in key rotation. | `0` = No<br />`1` = Yes | `0` |
+| **API key, models and reasoning**<br />`translation_openai_key`, `translation_openai_models`, `translation_openai_reasoning`, `translation_anthropic_key`, `translation_anthropic_models`, `translation_anthropic_reasoning`, `translation_anthropic_fallback` | Platform keys, model IDs one per line, optional reasoning effort and retry of declined Anthropic texts. | — | — |
+| **Prompt for language models**<br />`translation_llm_prompt` | Instructions for OpenAI/Anthropic; `{lang}` and `{source}` are replaced automatically. | — | default prompt |
+
+See [Multilingual reviews and machine translation](../tutorials/machine-translation.md).
 
 ### Mobile Devices
 
@@ -94,6 +112,10 @@ This page is generated from `admin/config.xml` (fieldset `component`) and the `e
 | **bootstrap.css**<br />`loadfw_bootstrap_css` | Some of these libraries can be disabled, some are always needed. Normally you should leave everything here enabled. **NOTE:** If you set some of these to be manually loaded in frontend, then you should make sure that they you loaded via some 3rd party extension, e.g. in your Joomla Template. **NOTE:** If you do not load the needed frameworks then behaviour/appearance of frontend forms (mostly item form) will get broken | `1` = Frontend<br />`2` = Manually in frontend | `2` (Manually in frontend) |
 | **icomoon.css**<br />`loadfw_icomoon_css` | Some of these libraries can be disabled, some are always needed. Normally you should leave everything here enabled. **NOTE:** If you set some of these to be manually loaded in frontend, then you should make sure that they you loaded via some 3rd party extension, e.g. in your Joomla Template. **NOTE:** If you do not load the needed frameworks then behaviour/appearance of frontend forms (mostly item form) will get broken | `1` = Frontend<br />`2` = Manually in frontend | `2` (Manually in frontend) |
 | **Load in frontend**<br />`loadfw_select2` | Load Choice controls on the frontend. Choose 'Manually in frontend' if your template loads the library. Native selects remain available without the library. | `1` = Both<br />`2` = Manually in frontend | `1` (Both) |
+
+:::note[Non-blocking frontend assets]
+After 5.5, the lightbox (GLightbox), the voting script and the Comments / Questions styles are loaded without blocking the first paint, improving FCP/LCP. Custom templates or scripts that use those libraries immediately while the page loads (for example an inline `GLightbox()` call) must wait for the `DOMContentLoaded` event.
+:::
 
 ### Performance
 

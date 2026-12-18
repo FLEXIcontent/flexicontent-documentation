@@ -6,8 +6,12 @@ sidebar_position: 6
 
 Display settings for category and multi-category list views: filters, sorting, links, pagination and more.
 
-:::info Source
+:::info[Source]
 This page is generated from `admin/config.xml` and the official `en-GB.com_flexicontent.ini` / `fr-FR.com_flexicontent.ini` language files of FLEXIcontent 5.x.
+:::
+
+:::note[Landing items and short URLs]
+Each category can display an item at its own address (`landing_item_id`) and use short child URLs (`short_child_urls`). These are **category parameters**, not global view settings; see [Use a category landing item](../tutorials/category-landing-page.md) and [Categories — options](../categories/options.md).
 :::
 
 ### Category-based views

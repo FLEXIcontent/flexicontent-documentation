@@ -4,7 +4,7 @@ sidebar_position: 1
 
 # Plugins
 
-FLEXIcontent fournit des plugins pour la recherche, le routage, les notifications, les boutons de l’éditeur et les sitemaps. Activez-les et configurez-les depuis **Extensions → Plugins**. Les 35 plugins de types de champs sont documentés dans la section [Champs](../fields/index.md).
+FLEXIcontent fournit des plugins pour la recherche, le routage, les notifications, les boutons de l’éditeur et les sitemaps. Activez-les et configurez-les depuis **Extensions → Plugins**. Les 37 plugins de types de champs sont documentés dans la section [Champs](../fields/index.md).
 
 ## Contenu
 
@@ -48,3 +48,4 @@ FLEXIcontent fournit des plugins pour la recherche, le routage, les notification
 | [Système — Routage avancé](./system-flexiadvroute.md) | 3 | [→](./system-flexiadvroute.md) |
 | [Système — Recherche par champs](./system-flexifieldsearch.md) | 2 | [→](./system-flexifieldsearch.md) |
 | [Système — Tâches cœur](./system-flexisystem.md) | 9 | [→](./system-flexisystem.md) |
+| [Système — Flexisyspro (shortcodes)](./system-flexisyspro.md) | 4 | [→](./system-flexisyspro.md) |

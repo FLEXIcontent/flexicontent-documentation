@@ -8,7 +8,7 @@ FLEXIcontent fournit des plugins pour la recherche, le routage, les notification
 
 > Plugin OSMap pour le composant FLEXIcontent
 
-:::info Source
+:::info[Source]
 Cette page est générée depuis `plugins/osmap/com_flexicontent/com_flexicontent.xml` et les fichiers de langue officiels de FLEXIcontent 5.x.
 :::
 

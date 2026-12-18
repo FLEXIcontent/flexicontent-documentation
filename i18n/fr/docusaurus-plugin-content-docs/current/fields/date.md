@@ -8,7 +8,7 @@ Plugin de champ 'Date' pour FLEXIcontent
 
 *Plugin : `date` — Date / horodatage / dates de publication*
 
-:::info Source
+:::info[Source]
 Cette page est générée depuis `plugins/flexicontent_fields/date/date.xml` et les fichiers de langue officiels de FLEXIcontent 5.x.
 :::
 

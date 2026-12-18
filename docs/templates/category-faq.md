@@ -6,7 +6,7 @@ sidebar_position: 6
 
 
 
-:::info Source
+:::info[Source]
 This page is generated from `site/templates/faq/category.xml` and the official FLEXIcontent 5.x language files.
 :::
 

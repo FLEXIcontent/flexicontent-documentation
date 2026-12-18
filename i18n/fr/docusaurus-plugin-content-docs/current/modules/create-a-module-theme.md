@@ -9,8 +9,8 @@ Dans FLEXIcontent, un **thème** de module s’appelle un **layout**. Il s’agi
 
 Ce guide présente la méthode sûre lors des mises à jour : placer le layout personnalisé dans le template Joomla actif. Elle s’applique à tous les modules FLEXIcontent ; les exemples utilisent `mod_flexicontent`.
 
-:::info Source
-Basé sur FLEXIcontent 5.3 (`master`, commit `5bc85a46712b32fae5845a134d48083f71a55419`), notamment `modules/mod_flexicontent/mod_flexicontent.xml`, `modules/mod_flexicontent/mod_flexicontent.php`, `modules/mod_flexicontent/helper.php`, `admin/elements/fclayout.php` et `admin/controllers/templates.raw.php`.
+:::info[Source]
+Basé sur FLEXIcontent 5.5 (`master`, commit `5bc85a46712b32fae5845a134d48083f71a55419`), notamment `modules/mod_flexicontent/mod_flexicontent.xml`, `modules/mod_flexicontent/mod_flexicontent.php`, `modules/mod_flexicontent/helper.php`, `admin/elements/fclayout.php` et `admin/controllers/templates.raw.php`.
 :::
 
 ## Terminologie

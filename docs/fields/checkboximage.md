@@ -8,7 +8,7 @@ Checkbox Image Field Plugin for FLEXIcontent
 
 *Plugin : `checkboximage` — Checkbox Image*
 
-:::info Source
+:::info[Source]
 This page is generated from `plugins/flexicontent_fields/checkboximage/checkboximage.xml` and the official FLEXIcontent 5.x language files.
 :::
 

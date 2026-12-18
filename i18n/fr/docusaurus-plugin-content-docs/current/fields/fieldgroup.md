@@ -8,7 +8,7 @@ Champs de groupe pour les plugin champ de FLEXIContent
 
 *Plugin : `fieldgroup` — Groupe de champs*
 
-:::info Source
+:::info[Source]
 Cette page est générée depuis `plugins/flexicontent_fields/fieldgroup/fieldgroup.xml` et les fichiers de langue officiels de FLEXIcontent 5.x.
 :::
 

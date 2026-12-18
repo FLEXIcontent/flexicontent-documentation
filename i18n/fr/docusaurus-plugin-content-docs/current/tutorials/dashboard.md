@@ -8,7 +8,7 @@ description: Réorganiser le tableau de bord d'administration FLEXIcontent, ajou
 
 **Public** : administrateur Joomla avec droit `core.admin` sur le composant FLEXIcontent.
 **Durée** : 5 à 10 minutes.
-**Nouveau en 5.3** : le tableau de bord est entièrement réorganisable, renommable, redimensionnable et exportable.
+**Nouveau en 5.5** : le tableau de bord est entièrement réorganisable, renommable, redimensionnable et exportable.
 
 Le tableau de bord est la page d'accueil de FLEXIcontent (`Components > FLEXIcontent`). Il regroupe des « tuiles » de lancement vers les gestionnaires, les éléments en attente et les informations système.
 

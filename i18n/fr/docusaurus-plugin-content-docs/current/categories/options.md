@@ -6,11 +6,20 @@ sidebar_position: 3
 
 Les catégories FLEXIcontent ajoutent leurs propres paramètres d’affichage, de filtrage, de liste et de flux RSS aux champs standard des catégories Joomla!. Ouvrez-les depuis **Composants → FLEXIcontent → Catégories**.
 
-:::info Source
+:::info[Source]
 Cette page est générée depuis `admin/models/forms/category.xml` et les fichiers de langue officiels de FLEXIcontent 5.x.
 :::
 
 ## Basique
+
+#### Page d’accueil et URLs
+
+| Option | Description | Type | Valeurs | Défaut |
+| --- | --- | --- | --- | --- |
+| **Contenu d’accueil**<br />`landing_item_id` | Affiche un contenu à l’adresse de la catégorie au lieu de la liste des contenus. Le contenu doit avoir cette catégorie comme catégorie principale ; une catégorie partagée utilise le contenu associé à la langue du visiteur. Effacez la sélection pour rétablir la liste. | `item` | — | — |
+| **URLs courtes des contenus enfants**<br />`short_child_urls` | Utilise directement l’alias de l’article après l’adresse de menu de cette catégorie, par ex. `/actualites/ecole-rouvre`. S’applique aux contenus dont la catégorie principale est cette catégorie, avec ou sans contenu d’accueil. `Non` conserve les réglages d’URL existants du site. | `fcradio` | `0` = No<br />`1` = Yes | `0` (No) |
+
+Voir [Utiliser un contenu comme page d’accueil de catégorie](../tutorials/category-landing-page.md).
 
 #### Image de la catégorie
 
@@ -638,5 +647,6 @@ Veillez noter que: l'ordre **'Nombre de téléchargement'** à besoin d'un champ
 | Option | Description | Type | Valeurs | Défaut |
 | --- | --- | --- | --- | --- |
 | **Libellé du titre alternatif de la page**<br />`page_title` | Description du titre alternatif de la page | `text` | — | — |
+| **H1 personnalisé**<br />`custom_h1` | Remplace le titre dans le H1 de la page. Accepte du texte brut et des clés de chaînes de langue ; seul le balisage `<span class="…">` est autorisé. Vide : utiliser le titre de la catégorie. | `text` | — | — |
 | **Auteur Joomla**<br />`author` | Metadata author description | `text` | — | — |
 | **Robots des moteurs de recherche**<br />`robots` | Indiquer si les robots des moteurs de recherche vont ajouter ce contenu dans leur base de données et s'ils doivent suivre (respectivement indexer) les liens qui y figurent | `fcradio` | `—` = Paramètres globaux<br />`index, follow` = index, follow<br />`noindex, follow` = noindex, follow<br />`index, nofollow` = index, nofollow<br />`noindex, nofollow` = noindex, nofollow | — |

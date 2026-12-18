@@ -7,8 +7,8 @@ sidebar_position: 3
 
 FLEXIcontent views bind custom fields to items and render the configured positions before a template runs. A template normally reads the prepared values instead of querying fields itself.
 
-:::info Source
-Examples and signatures come from FLEXIcontent 5.3 (`master`, commit `5bc85a46712b32fae5845a134d48083f71a55419`), mainly `site/classes/flexicontent.fields.php`, `site/views/category/view.html.php`, `admin/views/item/view.html.php` and the bundled `site/templates/*/category_items.php`.
+:::info[Source]
+Examples and signatures come from FLEXIcontent 5.5 (`master`, commit `5bc85a46712b32fae5845a134d48083f71a55419`), mainly `site/classes/flexicontent.fields.php`, `site/views/category/view.html.php`, `admin/views/item/view.html.php` and the bundled `site/templates/*/category_items.php`.
 :::
 
 ## Core API: `FlexicontentFields`

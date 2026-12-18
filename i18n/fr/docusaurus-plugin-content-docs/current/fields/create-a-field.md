@@ -7,8 +7,8 @@ sidebar_position: 2
 
 Un champ stocke une donnée structurée dans un contenu FLEXIcontent. Ce guide explique comment créer un champ personnalisé dans FLEXIcontent 5.x, l’associer à des types de contenu, puis le rendre disponible dans le formulaire de contenu et sur le site.
 
-:::info Source
-Basé sur FLEXIcontent 5.3 (`master`, commit `5bc85a46712b32fae5845a134d48083f71a55419`), notamment `admin/models/forms/field.xml`, `admin/models/field.php`, `admin/views/field/tmpl/default.php`, `admin/tables/flexicontent_fields.php` et `admin/controllers/fields.php`.
+:::info[Source]
+Basé sur FLEXIcontent 5.5 (`master`, commit `5bc85a46712b32fae5845a134d48083f71a55419`), notamment `admin/models/forms/field.xml`, `admin/models/field.php`, `admin/views/field/tmpl/default.php`, `admin/tables/flexicontent_fields.php` et `admin/controllers/fields.php`.
 :::
 
 ## Avant de commencer

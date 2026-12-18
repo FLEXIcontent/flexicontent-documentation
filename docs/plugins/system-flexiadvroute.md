@@ -8,7 +8,7 @@ FLEXIcontent provides plugins for search, routing, notifications, editor buttons
 
 > System Plugin for FLEXIcontent Advanced Routing
 
-:::info Source
+:::info[Source]
 This page is generated from `plugins/system/flexiadvroute/flexiadvroute.xml` and the official FLEXIcontent 5.x language files.
 :::
 

@@ -8,7 +8,7 @@ Plugin de champ « Texte » pour FLEXIcontent
 
 *Plugin : `text` — Texte*
 
-:::info Source
+:::info[Source]
 Cette page est générée depuis `plugins/flexicontent_fields/text/text.xml` et les fichiers de langue officiels de FLEXIcontent 5.x.
 :::
 

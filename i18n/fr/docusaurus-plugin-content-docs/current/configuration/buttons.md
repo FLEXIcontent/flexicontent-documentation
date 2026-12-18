@@ -6,7 +6,7 @@ sidebar_position: 4
 
 Boutons de la barre d’outils affichés dans les gestionnaires du backend.
 
-:::info Source
+:::info[Source]
 Cette page est générée depuis `admin/config.xml` et les fichiers de langue officiels `en-GB.com_flexicontent.ini` / `fr-FR.com_flexicontent.ini` de FLEXIcontent 5.x.
 :::
 

@@ -5,7 +5,7 @@ sidebar_position: 3
 
 # Référence des endpoints API
 
-Cette page liste tous les endpoints HTTP exposés par le plugin FLEXIcontent Web Services. Elle décrit l’implémentation de l’API FLEXIcontent 5.3 et suppose que les plugins et le jeton API décrits dans [Services Web JSON:API](./webservices.md) sont déjà configurés.
+Cette page liste tous les endpoints HTTP exposés par le plugin FLEXIcontent Web Services. Elle décrit l’implémentation de l’API FLEXIcontent 5.5 et suppose que les plugins et le jeton API décrits dans [Services Web JSON:API](./webservices.md) sont déjà configurés.
 
 Tous les chemins sont relatifs à l’URL de base de l’API :
 

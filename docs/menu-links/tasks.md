@@ -6,7 +6,7 @@ sidebar_position: 14
 
 
 
-:::info Source
+:::info[Source]
 This page is generated from `site/views/tasks/tmpl/default.xml` and the official FLEXIcontent 5.x language files.
 :::
 

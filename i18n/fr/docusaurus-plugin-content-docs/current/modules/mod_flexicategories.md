@@ -8,7 +8,7 @@ FLEXIcontent fournit six modules frontend pour afficher des contenus, des catég
 
 > Ce module affiche une liste de catégories depuis une catégorie parente
 
-:::info Source
+:::info[Source]
 Cette page est générée depuis `modules/mod_flexicategories/mod_flexicategories.xml` et les fichiers de langue officiels de FLEXIcontent 5.x.
 :::
 

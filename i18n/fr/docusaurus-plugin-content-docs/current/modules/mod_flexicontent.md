@@ -8,7 +8,7 @@ FLEXIcontent fournit six modules frontend pour afficher des contenus, des catég
 
 > Liste de contenu et plus, dans une position module
 
-:::info Source
+:::info[Source]
 Cette page est générée depuis `modules/mod_flexicontent/mod_flexicontent.xml` et les fichiers de langue officiels de FLEXIcontent 5.x.
 :::
 

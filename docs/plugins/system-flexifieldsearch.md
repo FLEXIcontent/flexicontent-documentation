@@ -8,7 +8,7 @@ FLEXIcontent provides plugins for search, routing, notifications, editor buttons
 
 > Adds a real-time search bar in the FlexiContent field edit view (admin).
 
-:::info Source
+:::info[Source]
 This page is generated from `plugins/system/flexifieldsearch/flexifieldsearch.xml` and the official FLEXIcontent 5.x language files.
 :::
 

@@ -8,7 +8,7 @@ Ce champ intègre dans les articles , un lecteur (vidéo/audio) à partir de sit
 
 *Plugin : `sharedmedia` — Vidéo/audio partagé*
 
-:::info Source
+:::info[Source]
 Cette page est générée depuis `plugins/flexicontent_fields/sharedmedia/sharedmedia.xml` et les fichiers de langue officiels de FLEXIcontent 5.x.
 :::
 

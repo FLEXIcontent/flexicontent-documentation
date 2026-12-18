@@ -8,7 +8,7 @@ FLEXI_FIELD_MEDIAFILE
 
 *Plugin : `mediafile` — MediaFile*
 
-:::info Source
+:::info[Source]
 This page is generated from `plugins/flexicontent_fields/mediafile/mediafile.xml` and the official FLEXIcontent 5.x language files.
 :::
 

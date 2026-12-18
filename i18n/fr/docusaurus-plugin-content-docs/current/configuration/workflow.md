@@ -6,7 +6,7 @@ sidebar_position: 10
 
 États de publication, permissions et workflow éditorial.
 
-:::info Source
+:::info[Source]
 Cette page est générée depuis `admin/config.xml` et les fichiers de langue officiels `en-GB.com_flexicontent.ini` / `fr-FR.com_flexicontent.ini` de FLEXIcontent 5.x.
 :::
 
@@ -106,3 +106,48 @@ Mise à jour d'un contenu: BESOIN DE L'APPROBATION DE LA VERSION (pour les auteu
 | **Texte personnalisé**<br />`text_notify_existing_reviewal` | Entrez un texte supplémentaire personnalisé à inclure dans l'e-mail de notification. **NOTE**: Ceci sera filtré comme une chaîne de langue (via JText) | — | — |
 
 #### Flux de travail
+
+### Fonctionnalités ajoutées après 5.5
+
+#### Notifications d’avis
+
+| Option | Description | Valeurs | Défaut |
+| --- | --- | --- | --- |
+| **Activer les notifications d’avis**<br />`enable_review_notifications` | Envoie un e-mail aux destinataires lorsqu’un visiteur soumet ou modifie un avis. Un échec d’envoi n’empêche jamais l’enregistrement de l’avis. | `0` = No<br />`1` = Yes | `0` (No) |
+| **Nouveaux avis**<br />`rv_notify_new` | Envoie un e-mail pour un nouvel avis. | `0` = No<br />`1` = Yes | `1` (Yes) |
+| **Avis modifiés**<br />`rv_notify_edited` | Envoie un e-mail lorsqu’un avis existant est modifié. | `0` = No<br />`1` = Yes | `0` (No) |
+| **Quels avis**<br />`rv_notify_scope` | Signale tous les avis ou seulement ceux en attente d’approbation. | `0` = All<br />`1` = Only pending | `0` (All) |
+| **Groupes d’utilisateurs / liste d’utilisateurs**<br />`usergrps_notify_review`, `userlist_notify_review` | Destinataires ; la liste d’utilisateurs accepte des IDs ou des noms d’utilisateur séparés par des virgules. | — | — |
+| **Envoyer les e-mails en CCI**<br />`rv_nf_send_as_bcc` | Masque les destinataires et utilise l’adresse administrateur du site comme destinataire principal. | `0` = No<br />`1` = Yes | `1` (Yes) |
+| **Texte personnalisé supplémentaire**<br />`text_notify_review` | Ajouté au modèle d’e-mail via `{NOTIFY_TEXT}`. | — | — |
+
+Modèles : **Review submitted** et **Review edited** dans **Système → Modèles de messagerie**. Voir [Avis multilingues et traduction automatique](../tutorials/machine-translation.md).
+
+#### Notifications de commentaires et questions
+
+| Option | Description | Valeurs | Défaut |
+| --- | --- | --- | --- |
+| **Activer les notifications de discussion**<br />`enable_discussion_notifications` | Envoie un e-mail aux modérateurs pour les commentaires et réponses des visiteurs. | `0` = No<br />`1` = Yes | `0` (No) |
+| **Nouveaux commentaires et questions**<br />`dc_notify_new` | Envoie un e-mail pour un nouveau commentaire/question. | `0` = No<br />`1` = Yes | `1` (Yes) |
+| **Réponses**<br />`dc_notify_replies` | Envoie un e-mail pour les réponses ; les réponses backend des gestionnaires sont exclues. | `0` = No<br />`1` = Yes | `1` (Yes) |
+| **Quels commentaires**<br />`dc_notify_scope` | Tous les commentaires ou seulement ceux en attente d’approbation. | `0` = All<br />`1` = Only pending | `0` (All) |
+| **Groupes d’utilisateurs / liste d’utilisateurs**<br />`usergrps_notify_discussion`, `userlist_notify_discussion` | Destinataires. | — | — |
+| **Envoyer les e-mails en CCI**<br />`dc_nf_send_as_bcc` | Masque les adresses des destinataires. | `0` = No<br />`1` = Yes | `1` (Yes) |
+
+Modèles : **Comment or question submitted** et **Reply or answer submitted**. Voir [Commentaires et questions](../tutorials/comments-and-questions.md).
+
+#### Collaboration par e-mail et notifications d’expiration
+
+Déplacé de Flexisyspro vers le cœur par la PR [#1554](https://github.com/FLEXIcontent/flexicontent-cck/pull/1554).
+
+| Option | Description | Valeurs | Défaut |
+| --- | --- | --- | --- |
+| **Collaborer par e-mail**<br />`enable_collaboration_email` | Permet aux éditeurs d’envoyer à un co-auteur un lien pour modifier un contenu. Nécessite le droit de modification du contenu des deux côtés. | `0` = No<br />`1` = Yes | `0` (No) |
+| **E-mails d’expiration des contenus**<br />`expiration_notifications` | Vérifie les contenus publiés au chargement de page, au plus une fois toutes les 15 minutes. | `0` = No<br />`1` = Yes | `0` (No) |
+| **Jours avant ou après expiration**<br />`expiration_notify_days` | Décalages séparés par des virgules ; les valeurs négatives sont après expiration. | — | `30,15,7,2,0,-1` |
+| **Notifier le propriétaire du contenu**<br />`expiration_notify_owner` | Envoie aussi un e-mail au propriétaire en plus des groupes. | `0` = No<br />`1` = Yes | `1` (Yes) |
+| **Notifier ces groupes d’utilisateurs**<br />`expiration_notify_groups` | Destinataires supplémentaires. | — | — |
+| **Masquer les adresses e-mail des groupes via CCI**<br />`expiration_send_as_bcc` | Le destinataire principal est défini ci-dessous ou correspond par défaut à l’expéditeur du site. | `0` = No<br />`1` = Yes | `1` (Yes) |
+| **Destinataire principal pour la CCI**<br />`expiration_main_recipient` | Remplace l’adresse d’expéditeur du site. | — | — |
+
+Voir [Fonctionnalités Flexisyspro désormais dans le cœur](../tutorials/flexisyspro-to-core.md).

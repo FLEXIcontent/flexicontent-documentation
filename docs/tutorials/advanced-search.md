@@ -8,7 +8,7 @@ description: Configure and use the FLEXIcontent advanced search form, word match
 
 **Audience**: administrators (setup) and visitors (use).  
 **Time**: 15 minutes.  
-**New in 5.3**: improved excerpts and highlighting, suggestions respect access rights, translated labels, and better handling of languages without spaces.
+**New in 5.5**: improved excerpts and highlighting, suggestions respect access rights, translated labels, and better handling of languages without spaces.
 
 Advanced search is provided by the FLEXIcontent component (`view=search`) and the compact module `mod_flexiadvsearch`. It queries the **flexiadvsearch** search plugin and enabled Joomla search areas.
 
@@ -81,8 +81,8 @@ If no type is selected, the message **Please select content type before using fi
 
 **All words** and **Any words** modes also accept quoted phrases. The form displays ignored words with **Words ignored (missing or too common)** and **Words ignored (too short, minimum length: %s)**.
 
-:::tip Short words in 5.3
-In 5.3, words too short to be indexed are also found as whole words on category and search pages. If you enable the global **Small / common words** option (`add_search_prefix`), rebuild the indexes.
+:::tip[Short words in 5.5]
+In 5.5, words too short to be indexed are also found as whole words on category and search pages. If you enable the global **Small / common words** option (`add_search_prefix`), rebuild the indexes.
 :::
 
 ## 4. Use autocomplete suggestions
@@ -128,6 +128,7 @@ The `mod_flexiadvsearch` module can display rich suggestions (image, truncated t
 - Opening the suggestions endpoint directly in the browser returns `Access Denied: Direct browser requests to this endpoint are strictly forbidden.`: only site AJAX requests are accepted.
 - Field filters and search fields are hidden if the user does not have the right to see them.
 - Do not confuse this search with **Joomla Smart Search / Finder** (`plugins/finder/flexicontent`), which uses its own index.
+- After 5.5, type limits are kept across submissions and the filter module/search module work without jQuery; custom layouts must use native JavaScript.
 
 ## See also
 

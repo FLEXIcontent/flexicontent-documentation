@@ -6,8 +6,12 @@ sidebar_position: 6
 
 Paramètres d’affichage des vues de liste de catégories et multi-catégories : filtres, tri, liens, pagination, etc.
 
-:::info Source
+:::info[Source]
 Cette page est générée depuis `admin/config.xml` et les fichiers de langue officiels `en-GB.com_flexicontent.ini` / `fr-FR.com_flexicontent.ini` de FLEXIcontent 5.x.
+:::
+
+:::note[Contenus d’accueil et URLs courtes]
+Chaque catégorie peut afficher un contenu à sa propre adresse (`landing_item_id`) et utiliser des URLs courtes pour les contenus enfants (`short_child_urls`). Il s’agit de **paramètres de catégorie**, pas de réglages globaux de vue ; voir [Utiliser un contenu comme page d’accueil de catégorie](../tutorials/category-landing-page.md) et [Catégories — options](../categories/options.md).
 :::
 
 ### Vue Catégorie

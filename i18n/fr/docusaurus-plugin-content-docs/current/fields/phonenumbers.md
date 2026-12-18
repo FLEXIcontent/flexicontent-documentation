@@ -8,7 +8,7 @@ Ce champ ajoute des numéros de téléphone aux contenus. Pour chaque numéro, v
 
 *Plugin : `phonenumbers` — Numéros de téléphone internationaux*
 
-:::info Source
+:::info[Source]
 Cette page est générée depuis `plugins/flexicontent_fields/phonenumbers/phonenumbers.xml` et les fichiers de langue officiels de FLEXIcontent 5.x.
 :::
 

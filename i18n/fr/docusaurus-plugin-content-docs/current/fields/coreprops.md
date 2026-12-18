@@ -8,7 +8,7 @@ Plugin de placement des propriétés cœur du formulaire de contenu pour FLEXIco
 
 *Plugin : `coreprops` — Propriété cœur*
 
-:::info Source
+:::info[Source]
 Cette page est générée depuis `plugins/flexicontent_fields/coreprops/coreprops.xml` et les fichiers de langue officiels de FLEXIcontent 5.x.
 :::
 

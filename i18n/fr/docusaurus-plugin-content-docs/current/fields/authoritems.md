@@ -8,7 +8,7 @@ Plugin pour FLEXIcontent - Article de l'auteur
 
 *Plugin : `authoritems` — Contenus de l’auteur*
 
-:::info Source
+:::info[Source]
 Cette page est générée depuis `plugins/flexicontent_fields/authoritems/authoritems.xml` et les fichiers de langue officiels de FLEXIcontent 5.x.
 :::
 

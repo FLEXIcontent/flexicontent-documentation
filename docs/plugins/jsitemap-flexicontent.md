@@ -8,7 +8,7 @@ FLEXIcontent provides plugins for search, routing, notifications, editor buttons
 
 > FLEXIcontent plugin for JSitemap
 
-:::info Source
+:::info[Source]
 This page is generated from `plugins/jsitemap/flexicontent/flexicontent.xml` and the official FLEXIcontent 5.x language files.
 :::
 

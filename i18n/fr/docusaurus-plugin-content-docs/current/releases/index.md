@@ -12,7 +12,8 @@ Cette section résume les changements importants de FLEXIcontent par version.
 
 | Version | Statut | Points marquants |
 |---|---|---|
-| [FLEXIcontent 5.3](./5-3.md) | À venir | Sécurité renforcée, compatibilité Joomla 6 / PHP 8.5, migration utf8mb4/InnoDB, avis, champs en lot, téléversement Uppy, tableau de bord personnalisable. |
+| [FLEXIcontent 5.5](./5-5.md) | Publiée | Sécurité renforcée, compatibilité Joomla 6 / PHP 8.5, migration utf8mb4/InnoDB, avis, champs en lot, téléversement Uppy, tableau de bord personnalisable. |
+| [Changements après la 5.5](./after-5-5.md) | En développement | Avis multilingues, traduction automatique, Commentaires / Questions, article vitrine de catégorie, H1 personnalisé, actions sur l’élément, fonctionnalités Flexisyspro dans le cœur, comptage des filtres plus rapide. |
 
 ## Guides liés
 

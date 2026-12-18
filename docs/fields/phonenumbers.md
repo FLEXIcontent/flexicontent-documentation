@@ -8,7 +8,7 @@ This field adds phone numbers to items. For each number you can add a label (e.g
 
 *Plugin : `phonenumbers` — International Phone Numbers*
 
-:::info Source
+:::info[Source]
 This page is generated from `plugins/flexicontent_fields/phonenumbers/phonenumbers.xml` and the official FLEXIcontent 5.x language files.
 :::
 

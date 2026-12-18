@@ -8,7 +8,7 @@ Plugin de champ de sous-formulaire pour FLEXIcontent
 
 *Plugin : `subform` — Subform*
 
-:::info Source
+:::info[Source]
 Cette page est générée depuis `plugins/flexicontent_fields/subform/subform.xml` et les fichiers de langue officiels de FLEXIcontent 5.x.
 :::
 

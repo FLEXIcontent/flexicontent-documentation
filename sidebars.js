@@ -3,6 +3,33 @@
 /** @type {import('@docusaurus/plugin-content-docs').SidebarsConfig} */
 const sidebars = {
   docs: [
+    {
+      type: 'category',
+      label: 'Releases',
+      link: {type: 'doc', id: 'releases/index'},
+      items: ['releases/5-5', 'releases/after-5-5'],
+    },
+    {
+      type: 'category',
+      label: 'Tutorials',
+      link: {type: 'doc', id: 'tutorials/index'},
+      items: [
+        'tutorials/dashboard',
+        'tutorials/lists-and-columns',
+        'tutorials/advanced-search',
+        'tutorials/files-and-media',
+        'tutorials/reviews-and-votes',
+        'tutorials/import-export',
+        'tutorials/batch-and-author-limits',
+        'tutorials/address-and-phone-fields',
+        'tutorials/machine-translation',
+        'tutorials/comments-and-questions',
+        'tutorials/category-landing-page',
+        'tutorials/custom-h1',
+        'tutorials/filter-counts',
+        'tutorials/flexisyspro-to-core',
+      ],
+    },
     'index',
     'intro',
     {
@@ -43,29 +70,6 @@ const sidebars = {
     },
     {
       type: 'category',
-      label: 'How-to guides',
-      link: {type: 'doc', id: 'tutorials/index'},
-      items: [
-        'tutorials/dashboard',
-        'tutorials/lists-and-columns',
-        'tutorials/advanced-search',
-        'tutorials/files-and-media',
-        'tutorials/reviews-and-votes',
-        'tutorials/import-export',
-        'tutorials/batch-and-author-limits',
-        'tutorials/address-and-phone-fields',
-      ],
-    },
-    {
-      type: 'category',
-      label: 'Releases',
-      link: {type: 'doc', id: 'releases/index'},
-      items: [
-        'releases/5-3',
-      ],
-    },
-    {
-      type: 'category',
       label: 'API',
       items: ['api/index', 'api/webservices', 'api/endpoints', 'api/mcp', 'api/php'],
     },
@@ -84,6 +88,8 @@ const sidebars = {
         'fields/checkboximage',
         'fields/color',
         'fields/comments',
+        'fields/discussion',
+        'fields/item_actions',
         'fields/core',
         'fields/coreprops',
         'fields/custom_form_html',
@@ -190,6 +196,7 @@ const sidebars = {
         'plugins/search-flexisearch',
         'plugins/system-flexiadvroute',
         'plugins/system-flexifieldsearch',
+        'plugins/system-flexisyspro',
         'plugins/system-flexisystem',
       ],
     },

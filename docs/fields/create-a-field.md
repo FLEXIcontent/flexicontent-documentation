@@ -7,8 +7,8 @@ sidebar_position: 2
 
 A field stores one piece of structured data in a FLEXIcontent item. This guide covers creating a normal custom field in FLEXIcontent 5.x, assigning it to content types, and making it available in the item form and on the frontend.
 
-:::info Source
-Based on FLEXIcontent 5.3 (`master`, commit `5bc85a46712b32fae5845a134d48083f71a55419`), mainly `admin/models/forms/field.xml`, `admin/models/field.php`, `admin/views/field/tmpl/default.php`, `admin/tables/flexicontent_fields.php` and `admin/controllers/fields.php`.
+:::info[Source]
+Based on FLEXIcontent 5.5 (`master`, commit `5bc85a46712b32fae5845a134d48083f71a55419`), mainly `admin/models/forms/field.xml`, `admin/models/field.php`, `admin/views/field/tmpl/default.php`, `admin/tables/flexicontent_fields.php` and `admin/controllers/fields.php`.
 :::
 
 ## Before you start

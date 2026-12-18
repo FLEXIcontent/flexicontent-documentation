@@ -8,8 +8,12 @@ FLEXIcontent fournit six modules frontend pour afficher des contenus, des catég
 
 > Ce module affiche un formulaire de recherche simple qui est en lien avec la vue recherche de FLEXIcontent
 
-:::info Source
+:::info[Source]
 Cette page est générée depuis `modules/mod_flexiadvsearch/mod_flexiadvsearch.xml` et les fichiers de langue officiels de FLEXIcontent 5.x.
+:::
+
+:::note[Après 5.5]
+Le module ne charge plus jQuery ; son JavaScript utilise les API natives du navigateur. Les mises en page personnalisées du module ne doivent pas dépendre de la présence de jQuery.
 :::
 
 ## Basique

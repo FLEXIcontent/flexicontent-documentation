@@ -8,7 +8,7 @@ Joomla Profile Field Plugin for FLEXIcontent
 
 *Plugin : `jprofile` — User Profile*
 
-:::info Source
+:::info[Source]
 This page is generated from `plugins/flexicontent_fields/jprofile/jprofile.xml` and the official FLEXIcontent 5.x language files.
 :::
 

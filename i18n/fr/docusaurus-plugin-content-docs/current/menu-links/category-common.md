@@ -6,7 +6,7 @@ sidebar_position: 2
 
 Options communes à tous les types d’éléments de menu basés sur les catégories : catégorie, multi-catégories, auteur, étiquettes, favoris et mes contenus.
 
-:::info Source
+:::info[Source]
 Cette page est générée depuis `site/views/category/tmpl/default.xml` et les fichiers de langue officiels de FLEXIcontent 5.x.
 :::
 

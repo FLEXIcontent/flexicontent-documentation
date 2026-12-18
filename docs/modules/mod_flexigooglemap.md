@@ -8,7 +8,7 @@ FLEXIcontent provides six frontend modules for displaying items, categories, sea
 
 > Module to display a googlemap with item like marker, position is done by flexicontent address field Thanks for helping : Georgios Papadakis and Marc Studer
 
-:::info Source
+:::info[Source]
 This page is generated from `modules/mod_flexigooglemap/mod_flexigooglemap.xml` and the official FLEXIcontent 5.x language files.
 :::
 

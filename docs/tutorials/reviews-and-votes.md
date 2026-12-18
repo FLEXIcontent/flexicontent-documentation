@@ -1,14 +1,14 @@
 ---
 sidebar_position: 6
 title: Collect votes and reviews
-description: Enable star ratings, reviews, moderation and review lists in FLEXIcontent 5.3.
+description: Enable star ratings, reviews, moderation and review lists in FLEXIcontent 5.5.
 ---
 
 # Collect votes and reviews
 
 **Audience**: content managers and administrators.  
 **Time**: 10 minutes.  
-**New in 5.3**: the Voting field accepts real reviews (text, author, rating, moderation, usefulness) in addition to star voting.
+**New in 5.5**: the Voting field accepts real reviews (text, author, rating, moderation, usefulness) in addition to star voting.
 
 The **Voting** field allows two distinct things:
 
@@ -41,7 +41,28 @@ Reviews are displayed in the detailed view of an item. In category lists or modu
 
 Settings `stars_size` (24 px), `stars_tooltips` (1), `stars_color` (`#FFB400`) and `stars_color_empty` (`#CCCCCC`) control star display. Vote form visibility is given by `vote_submit_inview` and access level `submit_acclvl`.
 
-:::warning Status
+After 5.5, `stars_display` and `stars_display_list` add a **Compact** mode:
+
+- **Item view**: a single star and the average as a number; the full row of stars appears on hover/tap so the visitor can vote.
+- **Lists**: a single star and the average number, without voting.
+
+Star rows are now drawn with CSS masks (`586e61dc3`), which keeps them sharp at the configured size.
+
+### Multilingual reviews
+
+Added after 5.5 by PR [#1506](https://github.com/FLEXIcontent/flexicontent-cck/pull/1506):
+
+| Option | Description | Default |
+| --- | --- | --- |
+| **Multilingual reviews**<br />`reviews_multilang` | Share reviews and ratings across the language associations of the item. A visitor who already voted on another translation changes that vote instead of adding another one. | `0` (No) |
+| **Show untranslated reviews**<br />`reviews_show_untranslated` | Show reviews written in another language when no translation exists. | `0` (No) |
+| **Automatic translation on publication**<br />`reviews_auto_translate` | Translate approved reviews into the published languages with the configured engine. | `0` (No) |
+
+Review translations are stored in `#__flexicontent_reviews_translations`. The Reviews manager has a language filter and quick view; a review edit form can translate the title/text before saving, and the list offers batch translation. A translated review on the site has a button to switch back to the original.
+
+See [Multilingual reviews and machine translation](./machine-translation.md) for the translation engine and the review notification emails.
+
+:::warning[Status]
 The review feature is still marked **ALPHA** in language files. The “Verify email ownership” setting is displayed but disabled: email address ownership is not verified.
 :::
 
@@ -83,7 +104,7 @@ In the **item** view only, a positive rating produces `aggregateRating` microdat
 - `ratingValue` = rating converted to percentage, rounded;
 - `ratingCount` = number of votes.
 
-These microdata are generated only for the main item identifier and for an authorized `item_microdata_itemtype`. In 5.3, the `itemReviewed` property was removed from rating microdata and a fatal error on items with extra votes without a rating row was fixed.
+These microdata are generated only for the main item identifier and for an authorized `item_microdata_itemtype`. In 5.5, the `itemReviewed` property was removed from rating microdata and a fatal error on items with extra votes without a rating row was fixed.
 
 ## Good to know
 
@@ -96,3 +117,4 @@ These microdata are generated only for the main item identifier and for an autho
 
 - [Customize the dashboard](./dashboard.md)
 - [Customize manager lists and columns](./lists-and-columns.md)
+- [Multilingual reviews and machine translation](./machine-translation.md)

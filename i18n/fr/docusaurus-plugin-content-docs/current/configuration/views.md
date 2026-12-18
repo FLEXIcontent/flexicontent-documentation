@@ -6,7 +6,7 @@ sidebar_position: 5
 
 Paramètres communs aux vues frontend (étiquettes, auteurs, recherche, favoris, etc.).
 
-:::info Source
+:::info[Source]
 Cette page est générée depuis `admin/config.xml` et les fichiers de langue officiels `en-GB.com_flexicontent.ini` / `fr-FR.com_flexicontent.ini` de FLEXIcontent 5.x.
 :::
 

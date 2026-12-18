@@ -8,7 +8,7 @@ Form Field Group Marker Field Plugin for FLEXIcontent. This field is used to mar
 
 *Plugin : `custom_form_html` — Custom HTML / Item Form Tab / Fieldset*
 
-:::info Source
+:::info[Source]
 This page is generated from `plugins/flexicontent_fields/custom_form_html/custom_form_html.xml` and the official FLEXIcontent 5.x language files.
 :::
 

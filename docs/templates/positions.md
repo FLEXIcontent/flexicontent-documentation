@@ -7,11 +7,11 @@ sidebar_position: 4
 
 FLEXIcontent templates expose **field positions**. In the administrator template editor, core and custom fields can be dragged into these positions. The saved order is then rendered by the template.
 
-:::info Source
-Based on FLEXIcontent 5.3 (`master`, commit `5bc85a46712b32fae5845a134d48083f71a55419`): `admin/views/template/tmpl/default.php`, `admin/views/template/view.html.php`, `admin/assets/js/layout_editor.js`, `admin/controllers/templates.php`, `admin/models/template.php`, `site/classes/helpers/tmpl.php` and `site/classes/flexicontent.fields.php`.
+:::info[Source]
+Based on FLEXIcontent 5.5 (`master`, commit `5bc85a46712b32fae5845a134d48083f71a55419`): `admin/views/template/tmpl/default.php`, `admin/views/template/view.html.php`, `admin/assets/js/layout_editor.js`, `admin/controllers/templates.php`, `admin/models/template.php`, `site/classes/helpers/tmpl.php` and `site/classes/flexicontent.fields.php`.
 :::
 
-:::caution Field positions are not Joomla module positions
+:::caution[Field positions are not Joomla module positions]
 This mechanism assigns FLEXIcontent **fields** to template slots. Joomla module positions are a separate concept. See [Module positions](#module-positions) below.
 :::
 

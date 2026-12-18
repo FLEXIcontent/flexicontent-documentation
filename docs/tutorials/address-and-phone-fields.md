@@ -8,7 +8,7 @@ description: Configure the international Address field with Google Places and th
 
 **Audience**: content managers, administrators.  
 **Time**: 10 minutes.  
-**New in 5.3**: the address field uses the Google Places widget, and the Phone field lists all countries when no limit is configured.
+**New in 5.5**: the address field uses the Google Places widget, and the Phone field lists all countries when no limit is configured.
 
 ## 1. Configure the International Address field (`addressint`)
 
@@ -32,7 +32,7 @@ Two distinct keys are needed: one for editing (Places) and one for display (Maps
 
 Settings `ac_types_default` and `ac_type_allowed_list` define proposed address types: `All`, `geocode`, `address`, `establishment`, `(regions)`, `(cities)`. `ac_country_default` and `ac_country_allowed_list` limit countries.
 
-In 5.3, the form uses the **Google Places** widget (`PlaceAutocompleteElement`): start typing an address, select a suggestion, then fields are filled automatically (address, city, province, postal code, country, latitude/longitude, URL). Changing the autocomplete type in the form reloads the corresponding suggestions.
+In 5.5, the form uses the **Google Places** widget (`PlaceAutocompleteElement`): start typing an address, select a suggestion, then fields are filled automatically (address, city, province, postal code, country, latitude/longitude, URL). Changing the autocomplete type in the form reloads the corresponding suggestions.
 
 If the proposed country is not allowed, a **COUNTRY_NOT_ALLOWED_WARNING** / **PLEASE_USE_COUNTRIES** warning is displayed and the value is refused. If Google cannot find the address: “Google could not look up this address. Try again or enter the address manually.”
 
@@ -54,7 +54,7 @@ Google limits restriction to **15 country codes**: beyond that, the list passed 
    - **Phone parts** (`use_phone`): 1, 2 or 3 parts (prefix, area, number);
    - **Max length**, **Size**, **Allow letters**;
    - display of label, country code, area code and `tel:` link (`add_tel_link`).
-2. In 5.3, if **no country is allowed**, the field loads **all available country codes**: the selector is no longer empty.
+2. In 5.5, if **no country is allowed**, the field loads **all available country codes**: the selector is no longer empty.
 3. If only one country is allowed, the selector is locked (`disabled` + `readonly`) and the value is kept in a hidden field.
 
 ### Value normalization

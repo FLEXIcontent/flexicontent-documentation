@@ -7,8 +7,8 @@ sidebar_position: 2
 
 A FLEXIcontent template is a folder of PHP, XML, CSS and LESS files. This page describes the 5.x structure used by the bundled templates `faq`, `grid`, `items-tabbed` and `table`.
 
-:::info Source
-The paths, file roles and XML examples come from FLEXIcontent 5.3 (`master`, commit `5bc85a46712b32fae5845a134d48083f71a55419`). The template editor descriptions are taken from `admin/views/template/tmpl/default.php`.
+:::info[Source]
+The paths, file roles and XML examples come from FLEXIcontent 5.5 (`master`, commit `5bc85a46712b32fae5845a134d48083f71a55419`). The template editor descriptions are taken from `admin/views/template/tmpl/default.php`.
 :::
 
 ## Where templates live

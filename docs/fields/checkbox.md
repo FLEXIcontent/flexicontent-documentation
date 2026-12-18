@@ -6,7 +6,7 @@ sidebar_position: 8
 
 Checkbox Field Plugin for FLEXIcontent
 
-:::info Source
+:::info[Source]
 This page is generated from `plugins/flexicontent_fields/checkbox/checkbox.xml` and the official FLEXIcontent 5.x language files.
 :::
 

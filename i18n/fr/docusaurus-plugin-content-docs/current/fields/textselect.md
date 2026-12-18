@@ -8,7 +8,7 @@ Plugin de champ 'Liste de textes' pour FLEXIcontent
 
 *Plugin : `textselect` — Sélection de texte*
 
-:::info Source
+:::info[Source]
 Cette page est générée depuis `plugins/flexicontent_fields/textselect/textselect.xml` et les fichiers de langue officiels de FLEXIcontent 5.x.
 :::
 

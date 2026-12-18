@@ -8,7 +8,7 @@ This field embeds into items, a media (video/audio) player from shared video sit
 
 *Plugin : `sharedmedia` — Shared Video/Audio*
 
-:::info Source
+:::info[Source]
 This page is generated from `plugins/flexicontent_fields/sharedmedia/sharedmedia.xml` and the official FLEXIcontent 5.x language files.
 :::
 

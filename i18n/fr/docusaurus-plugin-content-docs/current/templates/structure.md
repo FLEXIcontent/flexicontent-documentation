@@ -7,8 +7,8 @@ sidebar_position: 2
 
 Un modèle FLEXIcontent est un dossier de fichiers PHP, XML, CSS et LESS. Cette page décrit la structure 5.x utilisée par les modèles fournis `faq`, `grid`, `items-tabbed` et `table`.
 
-:::info Source
-Les chemins, les rôles des fichiers et les exemples XML proviennent de FLEXIcontent 5.3 (`master`, commit `5bc85a46712b32fae5845a134d48083f71a55419`). Les descriptions de l’éditeur de modèle sont extraites de `admin/views/template/tmpl/default.php`.
+:::info[Source]
+Les chemins, les rôles des fichiers et les exemples XML proviennent de FLEXIcontent 5.5 (`master`, commit `5bc85a46712b32fae5845a134d48083f71a55419`). Les descriptions de l’éditeur de modèle sont extraites de `admin/views/template/tmpl/default.php`.
 :::
 
 ## Où se trouvent les modèles

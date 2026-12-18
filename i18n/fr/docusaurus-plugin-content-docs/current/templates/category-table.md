@@ -6,7 +6,7 @@ sidebar_position: 9
 
 
 
-:::info Source
+:::info[Source]
 Cette page est générée depuis `site/templates/table/category.xml` et les fichiers de langue officiels de FLEXIcontent 5.x.
 :::
 

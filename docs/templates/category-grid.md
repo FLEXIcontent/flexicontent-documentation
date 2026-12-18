@@ -6,7 +6,7 @@ sidebar_position: 7
 
 
 
-:::info Source
+:::info[Source]
 This page is generated from `site/templates/grid/category.xml` and the official FLEXIcontent 5.x language files.
 :::
 

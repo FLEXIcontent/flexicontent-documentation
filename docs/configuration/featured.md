@@ -6,7 +6,7 @@ sidebar_position: 8
 
 Settings for featured items and the categories used to select them.
 
-:::info Source
+:::info[Source]
 This page is generated from `admin/config.xml` and the official `en-GB.com_flexicontent.ini` / `fr-FR.com_flexicontent.ini` language files of FLEXIcontent 5.x.
 :::
 

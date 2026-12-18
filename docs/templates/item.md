@@ -6,7 +6,7 @@ sidebar_position: 5
 
 Item template parameters. They are identical for all four templates (faq, grid, items-tabbed and table).
 
-:::info Source
+:::info[Source]
 This page is generated from `site/templates/faq/item.xml` and the official FLEXIcontent 5.x language files.
 :::
 

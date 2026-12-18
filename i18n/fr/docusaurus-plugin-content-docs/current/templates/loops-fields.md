@@ -7,8 +7,8 @@ sidebar_position: 3
 
 Les vues FLEXIcontent lient les champs personnalisés aux contenus et rendent les positions configurées avant l’exécution du modèle. Un modèle lit normalement les valeurs préparées au lieu d’interroger les champs lui-même.
 
-:::info Source
-Les exemples et les signatures proviennent de FLEXIcontent 5.3 (`master`, commit `5bc85a46712b32fae5845a134d48083f71a55419`), principalement `site/classes/flexicontent.fields.php`, `site/views/category/view.html.php`, `admin/views/item/view.html.php` et les fichiers `site/templates/*/category_items.php` fournis.
+:::info[Source]
+Les exemples et les signatures proviennent de FLEXIcontent 5.5 (`master`, commit `5bc85a46712b32fae5845a134d48083f71a55419`), principalement `site/classes/flexicontent.fields.php`, `site/views/category/view.html.php`, `admin/views/item/view.html.php` et les fichiers `site/templates/*/category_items.php` fournis.
 :::
 
 ## API centrale : `FlexicontentFields`

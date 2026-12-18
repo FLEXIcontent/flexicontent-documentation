@@ -8,7 +8,7 @@ FLEXIcontent provides six frontend modules for displaying items, categories, sea
 
 > Content listings and more, in a module position
 
-:::info Source
+:::info[Source]
 This page is generated from `modules/mod_flexicontent/mod_flexicontent.xml` and the official FLEXIcontent 5.x language files.
 :::
 

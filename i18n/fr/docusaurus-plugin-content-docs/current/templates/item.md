@@ -6,7 +6,7 @@ sidebar_position: 5
 
 Paramètres du modèle de contenu. Ils sont identiques pour les quatre modèles (faq, grid, items-tabbed et table).
 
-:::info Source
+:::info[Source]
 Cette page est générée depuis `site/templates/faq/item.xml` et les fichiers de langue officiels de FLEXIcontent 5.x.
 :::
 

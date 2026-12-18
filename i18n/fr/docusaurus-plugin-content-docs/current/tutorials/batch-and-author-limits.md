@@ -8,7 +8,7 @@ description: Utiliser le batch pour mettre à jour/copier/déplacer des élémen
 
 **Public** : administrateurs et responsables de contenu.
 **Durée** : 10 minutes.
-**Nouveau en 5.3** : le traitement par lot sait fixer les valeurs des champs personnalisés ; les limites par auteur peuvent être fixes indépendamment de l'option « Override category configuration » et inclure/exclure les sous-catégories.
+**Nouveau en 5.5** : le traitement par lot sait fixer les valeurs des champs personnalisés ; les limites par auteur peuvent être fixes indépendamment de l'option « Override category configuration » et inclure/exclure les sous-catégories.
 
 ## 1. Traiter plusieurs éléments d'un coup
 
@@ -26,7 +26,7 @@ description: Utiliser le batch pour mettre à jour/copier/déplacer des élémen
 
 ---
 
-## 2. Renseigner des champs personnalisés en lot (nouveau en 5.3)
+## 2. Renseigner des champs personnalisés en lot (nouveau en 5.5)
 
 Dans la fenêtre **Batch**, ouvrez la section **Custom fields** :
 
@@ -60,7 +60,7 @@ Ces réglages portent sur un **élément de menu** de type **Category** utilisan
    - **Max author items per category** (`author_limit_per_cat`) : nombre maximum par catégorie (`0` = illimité). Les premiers éléments selon l'ordre de la liste sont conservés ; un élément assigné à plusieurs catégories n'est compté qu'une fois.
 5. Enregistrez le menu et affichez la page correspondante.
 
-### Comportement (5.3)
+### Comportement (5.5)
 
 - Les limites s'appliquent **uniquement** au layout `author`, pas aux autres vues de catégorie.
 - Elles sont lues depuis les paramètres du menu même quand **Override category configuration** est désactivé (PR #1371).

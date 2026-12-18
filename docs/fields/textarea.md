@@ -6,7 +6,7 @@ sidebar_position: 36
 
 Textarea Field Plugin for FLEXIcontent
 
-:::info Source
+:::info[Source]
 This page is generated from `plugins/flexicontent_fields/textarea/textarea.xml` and the official FLEXIcontent 5.x language files.
 :::
 

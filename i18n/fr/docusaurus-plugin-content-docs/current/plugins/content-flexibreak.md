@@ -8,7 +8,7 @@ FLEXIcontent fournit des plugins pour la recherche, le routage, les notification
 
 > Alternative FLEXIcontent au plugin saut de page standard (offre une pagination instantanée en javascript et autres alternatives). Permettre la création d'un article paginé avec table des matières optionnelle. Insérer des sauts de page à l'aide du bouton de saut de page normalement trouvé sous le texte dans un article. Le saut de page sera affiché dans la fenêtre de texte comme une simple ligne…
 
-:::info Source
+:::info[Source]
 Cette page est générée depuis `plugins/content/flexibreak/flexibreak.xml` et les fichiers de langue officiels de FLEXIcontent 5.x.
 :::
 

@@ -6,15 +6,16 @@ sidebar_position: 2
 
 L’écran **Options** est la page de configuration principale de FLEXIcontent. Il s’ouvre depuis **Composants → FLEXIcontent → Options** dans l’administration Joomla!.
 
-Il est organisé en trois sous-onglets :
+Il est organisé en quatre sous-onglets :
 
 | Onglet | Contenu |
 | --- | --- |
-| Général | Recherche textuelle, multilingue, appareils mobiles |
+| Général | Recherche textuelle, multilingue et traduction automatique, appareils mobiles |
 | Styles CSS | Hauteurs des éléments de formulaire, rechargement de page |
 | Avancé | Frameworks navigateur, performances, utilisation / débogage |
+| Workflow | États de publication, notifications, avis, commentaires, collaboration et e-mails d’expiration |
 
-:::info Source
+:::info[Source]
 Cette page est générée à partir de `admin/config.xml` (fieldset `component`) et du fichier `en-GB.com_flexicontent.ini` de FLEXIcontent 5.x.
 :::
 
@@ -41,6 +42,23 @@ Cette page est générée à partir de `admin/config.xml` (fieldset `component`)
 | --- | --- | --- | --- |
 | **Méthode de traduction**<br />`flexi_fish` | Les traductions natives traduisent entièrement les contenus (TOUS les champs) en associant plusieurs contenus de langues différentes qui traduisent le même contenu. Si vous utilisez l’option Falang (contenu unique), les champs personnalisés ne peuvent pas être traduits. | `0` = Natif<br />`1` = Natif et Falang | `0` (Natif) |
 | **Modifier en ligne**<br />`editjf_translations` | Vous pouvez modifier les traductions Falang des contenus via le formulaire d’édition de contenu. **REMARQUE :** (a) cela permet de modifier les champs : titre, alias, description, metadesc, metakey (les autres champs Falang comme les attributs et publish_up/publish_down seront forcés aux valeurs communes). (b) Un avertissement s’affiche si vous désactivez cette option alors que des traductions Falang sont détectées. Il est recommandé d’utiliser la méthode de traduction native pour les contenus et Falang pour les autres parties du site. | `0` = Non<br />`1` = Non, désactiver l’avertissement<br />`2` = Oui | `0` (Non) |
+
+### Traduction automatique
+
+Ajouté après 5.5. Ces options sont utilisées par la traduction des contenus et des avis, ainsi que par le champ Comments / Questions.
+
+| Option | Description | Valeurs | Défaut |
+| --- | --- | --- | --- |
+| **Moteur de traduction**<br />`translation_engine` | Service de traduction principal. `None` conserve la traduction manuelle. | `''` = None (manual)<br />`deepl` = DeepL<br />`google` = Google Translate<br />`openai` = OpenAI<br />`anthropic` = Anthropic | `''` |
+| **Rotation**<br />`translation_rotation` | Utilise des clés API supplémentaires d’un service, ou passe au service activé suivant après la dernière clé. | `0` = No<br />`1` = Keys within a service<br />`2` = All enabled services | `0` |
+| **Préserver le formatage HTML**<br />`translation_preserve_html` | Conserve les balises HTML en place ; le texte brut comme les avis garde ses retours à la ligne. | `0` = No<br />`1` = Yes | `1` (Yes) |
+| **Utiliser DeepL / Google Translate**<br />`translation_deepl_on`, `translation_google_on` | Active un service sans supprimer ses clés. | `0` = No<br />`1` = Yes | `1` |
+| **Clé API DeepL / Google et clés supplémentaires**<br />`translation_deepl_key`, `translation_deepl_keys`, `translation_google_key`, `translation_google_keys` | Identifiants API. Les clés sont vérifiées à l’ouverture des paramètres et pendant la saisie. | — | — |
+| **Utiliser OpenAI / Anthropic**<br />`translation_openai_on`, `translation_anthropic_on` | Traduction par modèles de langage ; ces services ne participent pas à la rotation des clés. | `0` = No<br />`1` = Yes | `0` |
+| **Clé API, modèles et raisonnement**<br />`translation_openai_key`, `translation_openai_models`, `translation_openai_reasoning`, `translation_anthropic_key`, `translation_anthropic_models`, `translation_anthropic_reasoning`, `translation_anthropic_fallback` | Clés de plateforme, identifiants de modèles (un par ligne), effort de raisonnement optionnel et nouvelle tentative pour les textes refusés par Anthropic. | — | — |
+| **Prompt pour les modèles de langage**<br />`translation_llm_prompt` | Instructions pour OpenAI/Anthropic ; `{lang}` et `{source}` sont remplacés automatiquement. | — | prompt par défaut |
+
+Voir [Avis multilingues et traduction automatique](../tutorials/machine-translation.md).
 
 ### Appareils mobiles
 
@@ -94,6 +112,10 @@ Cette page est générée à partir de `admin/config.xml` (fieldset `component`)
 | **bootstrap.css**<br />`loadfw_bootstrap_css` | Certaines bibliothèques peuvent être désactivées, d’autres sont toujours nécessaires. Normalement, laissez tout activé. **REMARQUE :** si vous choisissez un chargement manuel en frontend, assurez-vous que la bibliothèque est chargée par une extension tierce, par exemple dans votre template Joomla. Sans les frameworks nécessaires, le comportement et l’apparence des formulaires frontend (surtout le formulaire de contenu) seront cassés. | `1` = Frontend<br />`2` = Manuellement en frontend | `2` (Manuellement en frontend) |
 | **icomoon.css**<br />`loadfw_icomoon_css` | Certaines bibliothèques peuvent être désactivées, d’autres sont toujours nécessaires. Normalement, laissez tout activé. **REMARQUE :** si vous choisissez un chargement manuel en frontend, assurez-vous que la bibliothèque est chargée par une extension tierce, par exemple dans votre template Joomla. Sans les frameworks nécessaires, le comportement et l’apparence des formulaires frontend (surtout le formulaire de contenu) seront cassés. | `1` = Frontend<br />`2` = Manuellement en frontend | `2` (Manuellement en frontend) |
 | **Charger en frontend**<br />`loadfw_select2` | Charger les contrôles de choix (Choice) en frontend. Choisissez « Manuellement en frontend » si votre template charge la bibliothèque. Les listes déroulantes natives restent disponibles sans la bibliothèque. | `1` = Les deux<br />`2` = Manuellement en frontend | `1` (Les deux) |
+
+:::note[Ressources frontend non bloquantes]
+Après 5.5, la lightbox (GLightbox), le script de vote et les styles de Comments / Questions sont chargés sans bloquer le premier affichage, ce qui améliore le FCP/LCP. Les templates ou scripts personnalisés qui utilisent ces bibliothèques immédiatement au chargement de la page (par exemple un appel inline `GLightbox()`) doivent attendre l’événement `DOMContentLoaded`.
+:::
 
 ### Performances
 

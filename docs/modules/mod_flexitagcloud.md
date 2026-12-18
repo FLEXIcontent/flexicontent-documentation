@@ -8,7 +8,7 @@ FLEXIcontent provides six frontend modules for displaying items, categories, sea
 
 > Tags Cloud Module for FLEXIcontent
 
-:::info Source
+:::info[Source]
 This page is generated from `modules/mod_flexitagcloud/mod_flexitagcloud.xml` and the official FLEXIcontent 5.x language files.
 :::
 

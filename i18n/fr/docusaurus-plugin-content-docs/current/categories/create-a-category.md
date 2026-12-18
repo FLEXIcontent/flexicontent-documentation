@@ -9,8 +9,8 @@ FLEXIcontent utilise les catégories natives de Joomla! et y ajoute ses propres 
 
 Cette page décrit la procédure dans l’administration. Pour le concept, voir [Catégories](../concepts/categories.md) ; pour tous les réglages, voir [Catégories — options](./options.md).
 
-:::info Source
-Basé sur FLEXIcontent 5.3 (`master`, commit `5bc85a46712b32fae5845a134d48083f71a55419`), notamment `admin/models/forms/category.xml`, `admin/models/category.php`, `admin/views/category/view.html.php`, `admin/views/category/tmpl/default.php`, `admin/controllers/category.php` et `admin/access.xml`.
+:::info[Source]
+Basé sur FLEXIcontent 5.5 (`master`, commit `5bc85a46712b32fae5845a134d48083f71a55419`), notamment `admin/models/forms/category.xml`, `admin/models/category.php`, `admin/views/category/view.html.php`, `admin/views/category/tmpl/default.php`, `admin/controllers/category.php` et `admin/access.xml`.
 :::
 
 ## Avant de commencer

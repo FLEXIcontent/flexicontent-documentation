@@ -8,7 +8,7 @@ description: Reorganize the FLEXIcontent administration dashboard, add tiles, an
 
 **Audience**: Joomla administrators with `core.admin` on FLEXIcontent.  
 **Time**: 5 to 10 minutes.  
-**New in 5.3**: the dashboard can be reorganized, renamed, resized, and exported.
+**New in 5.5**: the dashboard can be reorganized, renamed, resized, and exported.
 
 The dashboard is the FLEXIcontent home page (`Components > FLEXIcontent`). It gathers launch tiles for managers, waiting items, and system information.
 
@@ -36,7 +36,7 @@ The page contains:
 
 Two blocks are **always present** and cannot be deleted: **Waiting for action** and **System info**. You can still move, resize, and rename them.
 
-:::note Condition
+:::note[Condition]
 The customization button appears only after post-installation and the first configuration save, and only for users with `core.admin`.
 :::
 
@@ -87,7 +87,7 @@ The displayed hint is: *“Drag blocks and buttons to reorder them, rename them 
 4. Pick a background color; the `↺` (**Reset color**) button restores the default color.
 5. The `✕` button deletes a custom block, or removes a tile from a block.
 
-:::tip Responsive behavior
+:::tip[Responsive behavior]
 On screens narrower than 1200 px, the grid switches to a single column: selected widths no longer have a visual effect.
 :::
 
@@ -119,7 +119,7 @@ Accepted URLs are `http://`, `https://`, `mailto:` and relative URLs. `javascrip
 - **Import** validates the file in the browser, then applies the layout in the editor. A message confirms: *“Layout imported. Review it and click Save to apply it.”* If the file is invalid: *“The file is not a valid FLEXIcontent dashboard layout”*.
 - **Default layout** restores the original layout.
 
-:::caution Import is not save
+:::caution[Import is not save]
 After importing, click **Save**. Until you save, no change is permanently applied.
 :::
 
@@ -136,7 +136,7 @@ In **Components > FLEXIcontent > Configuration**, **Dashboard** tab:
 | **Modal item edit** (`dashboard_modal_item_edit`) | Opens item edit in a popup |
 | **Disable FC logo**, **Hide license and credits** | System card customization |
 
-:::warning Permissions are not layout
+:::warning[Permissions are not layout]
 Hiding a button does not remove access to the corresponding view; access is still controlled by Joomla permissions. The layout is **global to the component**, stored in `com_flexicontent` parameters: all `core.admin` users see the same layout.
 :::
 

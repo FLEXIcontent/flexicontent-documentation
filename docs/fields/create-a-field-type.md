@@ -9,8 +9,8 @@ A **field type** is a Joomla plugin in the `flexicontent_fields` group. It provi
 
 Write a new field type only when an existing type plus a [field layout](./field-layouts.md) cannot do the job. If you only want to add a field of an existing type, follow [Create a field](./create-a-field.md) instead.
 
-:::info Source
-Based on FLEXIcontent 5.3 (`master`, commit `5bc85a46712b32fae5845a134d48083f71a55419`), especially `plugins/flexicontent_fields/text/`, `admin/helpers/fcfield/parentfield.php`, `admin/models/field.php`, `admin/models/parentclassitem.php`, `site/classes/helpers/flexiutilities.php` and `site/classes/helpers/db.php`.
+:::info[Source]
+Based on FLEXIcontent 5.5 (`master`, commit `5bc85a46712b32fae5845a134d48083f71a55419`), especially `plugins/flexicontent_fields/text/`, `admin/helpers/fcfield/parentfield.php`, `admin/models/field.php`, `admin/models/parentclassitem.php`, `site/classes/helpers/flexiutilities.php` and `site/classes/helpers/db.php`.
 :::
 
 ## What you are creating

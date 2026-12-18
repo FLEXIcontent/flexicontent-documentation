@@ -43,9 +43,9 @@
     "message": "Plugins",
     "description": "The label for category 'Plugins' in sidebar 'docs'"
   },
-  "sidebar.docs.category.How-to guides": {
-    "message": "Guides pratiques",
-    "description": "The label for category 'How-to guides' in sidebar 'docs'"
+  "sidebar.docs.category.Tutorials": {
+    "message": "Tutoriels",
+    "description": "The label for category 'Tutorials' in sidebar 'docs'"
   },
   "sidebar.docs.category.Releases": {
     "message": "Versions",

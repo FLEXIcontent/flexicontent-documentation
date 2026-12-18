@@ -8,7 +8,7 @@ description: Configurer et utiliser le formulaire de recherche avancée FLEXIcon
 
 **Public** : administrateurs (mise en place) et visiteurs (utilisation).
 **Durée** : 15 minutes.
-**Nouveau en 5.3** : extraits et surlignage améliorés, suggestions respectant les droits d'accès, libellés traduits, prise en charge des langues sans espaces.
+**Nouveau en 5.5** : extraits et surlignage améliorés, suggestions respectant les droits d'accès, libellés traduits, prise en charge des langues sans espaces.
 
 La recherche avancée est proposée par le composant FLEXIcontent (`view=search`) et par le module compact `mod_flexiadvsearch`. Elle interroge le plugin de recherche **flexiadvsearch** et les zones Joomla activées.
 
@@ -83,7 +83,7 @@ Si aucun type n'est sélectionné, le message **Please select content type befor
 
 Les modes **All words** et **Any words** acceptent aussi des phrases entre guillemets. Le formulaire affiche les mots ignorés avec **Words ignored (missing or too common)** et **Words ignored (too short, minimum length: %s)**.
 
-> En 5.3, les mots trop courts pour être indexés sont également retrouvés comme mots entiers sur les pages de catégorie et de recherche. Si vous activez l'option globale **Small / common words** (`add_search_prefix`), reconstruisez les index.
+> En 5.5, les mots trop courts pour être indexés sont également retrouvés comme mots entiers sur les pages de catégorie et de recherche. Si vous activez l'option globale **Small / common words** (`add_search_prefix`), reconstruisez les index.
 
 ---
 
@@ -132,6 +132,7 @@ Le module `mod_flexiadvsearch` peut afficher des suggestions enrichies (image, t
 - Ouvrir l'endpoint de suggestions directement dans le navigateur renvoie une erreur `Access Denied: Direct browser requests to this endpoint are strictly forbidden.` : seules les requêtes AJAX du site sont acceptées.
 - Les filtres par type et les champs de recherche sont masqués si l'utilisateur n'a pas le droit de les voir.
 - Ne confondez pas cette recherche avec **Joomla Smart Search / Finder** (`plugins/finder/flexicontent`), qui utilise son propre index.
+- Après 5.5, les limites de types sont conservées entre les soumissions et le module de filtre/module de recherche fonctionnent sans jQuery ; les mises en page personnalisées doivent utiliser du JavaScript natif.
 
 ---
 

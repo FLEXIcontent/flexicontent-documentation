@@ -1,14 +1,14 @@
 ---
 sidebar_position: 6
 title: Collecter les votes et les avis
-description: Activer les étoiles, les avis, la modération et les listes d'avis dans FLEXIcontent 5.3.
+description: Activer les étoiles, les avis, la modération et les listes d'avis dans FLEXIcontent 5.5.
 ---
 
 # Voter et gérer les avis sur les éléments
 
 **Public** : responsables de contenu et administrateurs.
 **Durée** : 10 minutes.
-**Nouveau en 5.3** : le champ Voting accepte de véritables avis (texte, auteur, notation, modération, utilité) en plus du vote par étoiles.
+**Nouveau en 5.5** : le champ Voting accepte de véritables avis (texte, auteur, notation, modération, utilité) en plus du vote par étoiles.
 
 Le champ **Voting** permet deux choses distinctes :
 
@@ -41,7 +41,30 @@ Les avis sont affichés dans la vue détaillée d'un élément. Dans les listes 
 
 Les réglages `stars_size` (24 px), `stars_tooltips` (1), `stars_color` (`#FFB400`) et `stars_color_empty` (`#CCCCCC`) contrôlent l'affichage des étoiles. La visibilité du formulaire de vote est donnée par `vote_submit_inview` et le niveau d'accès `submit_acclvl`.
 
-> **Statut** : la fonctionnalité d'avis est encore marquée **ALPHA** dans les fichiers de langue. Le réglage « Verify email ownership » est affiché mais désactivé : la propriété de l'adresse e-mail n'est pas vérifiée.
+Après 5.5, `stars_display` et `stars_display_list` ajoutent un mode **Compact** :
+
+- **Vue contenu** : une seule étoile et la moyenne en nombre ; la rangée complète d’étoiles apparaît au survol/toucher pour permettre le vote.
+- **Listes** : une seule étoile et la moyenne en nombre, sans vote.
+
+Les étoiles sont désormais dessinées avec des masques CSS (`586e61dc3`), ce qui les garde nettes à la taille configurée.
+
+### Avis multilingues
+
+Ajouté après 5.5 par la PR [#1506](https://github.com/FLEXIcontent/flexicontent-cck/pull/1506) :
+
+| Option | Description | Défaut |
+| --- | --- | --- |
+| **Avis multilingues**<br />`reviews_multilang` | Partage les avis et notes entre les associations de langue du contenu. Un visiteur qui a déjà voté sur une autre traduction modifie ce vote au lieu d’en ajouter un autre. | `0` (No) |
+| **Afficher les avis non traduits**<br />`reviews_show_untranslated` | Affiche les avis rédigés dans une autre langue lorsqu’aucune traduction n’existe. | `0` (No) |
+| **Traduction automatique à la publication**<br />`reviews_auto_translate` | Traduit les avis approuvés dans les langues publiées avec le moteur configuré. | `0` (No) |
+
+Les traductions d’avis sont stockées dans `#__flexicontent_reviews_translations`. Le gestionnaire des avis propose un filtre de langue et une vue rapide ; un formulaire d’édition permet de traduire le titre/le texte avant enregistrement, et la liste propose une traduction par lot. Un avis traduit sur le site dispose d’un bouton pour revenir à l’original.
+
+Voir [Avis multilingues et traduction automatique](./machine-translation.md) pour le moteur de traduction et les e-mails de notification d’avis.
+
+:::warning[Statut]
+La fonctionnalité d’avis est encore marquée **ALPHA** dans les fichiers de langue. Le réglage « Verify email ownership » est affiché mais désactivé : la propriété de l’adresse e-mail n’est pas vérifiée.
+:::
 
 ---
 
@@ -87,7 +110,7 @@ Dans la vue **item** uniquement, une note positive produit des microdonnées `ag
 - `ratingValue` = note convertie en pourcentage, arrondie ;
 - `ratingCount` = nombre de votes.
 
-Ces microdonnées ne sont générées que pour l'identifiant principal de l'élément et pour un type `item_microdata_itemtype` autorisé. En 5.3, la propriété `itemReviewed` a été retirée des microdonnées de note (PR #1457) et une erreur fatale sur les éléments ayant des votes supplémentaires sans ligne de note a été corrigée (PR #1397).
+Ces microdonnées ne sont générées que pour l'identifiant principal de l'élément et pour un type `item_microdata_itemtype` autorisé. En 5.5, la propriété `itemReviewed` a été retirée des microdonnées de note (PR #1457) et une erreur fatale sur les éléments ayant des votes supplémentaires sans ligne de note a été corrigée (PR #1397).
 
 ---
 
@@ -104,3 +127,4 @@ Ces microdonnées ne sont générées que pour l'identifiant principal de l'él�
 
 - [Personnaliser le tableau de bord](./dashboard.md)
 - [Personnaliser les listes et les colonnes](./lists-and-columns.md)
+- [Avis multilingues et traduction automatique](./machine-translation.md)

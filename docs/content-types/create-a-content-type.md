@@ -9,8 +9,8 @@ A **content type** is an administrator record that defines the fields, authoring
 
 This page covers the administrator procedure. To write the PHP code of a new field type, see [Create a field type](../fields/create-a-field-type.md).
 
-:::info Source
-Based on FLEXIcontent 5.3 (`master`, commit `5bc85a46712b32fae5845a134d48083f71a55419`), mainly `admin/models/forms/type.xml`, `admin/models/type.php`, `admin/tables/flexicontent_types.php`, `admin/views/type/view.html.php`, `admin/views/type/tmpl/default.php`, `admin/controllers/types.php` and `admin/access.xml`.
+:::info[Source]
+Based on FLEXIcontent 5.5 (`master`, commit `5bc85a46712b32fae5845a134d48083f71a55419`), mainly `admin/models/forms/type.xml`, `admin/models/type.php`, `admin/tables/flexicontent_types.php`, `admin/views/type/view.html.php`, `admin/views/type/tmpl/default.php`, `admin/controllers/types.php` and `admin/access.xml`.
 :::
 
 ## Before you start

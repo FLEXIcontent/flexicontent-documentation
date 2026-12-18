@@ -8,7 +8,7 @@ description: Configurer le champ Adresse internationale avec Google Places et le
 
 **Public** : responsables de contenu, administrateurs.
 **Durée** : 10 minutes.
-**Nouveau en 5.3** : l'adresse utilise le widget Google Places, et le champ Téléphone liste tous les pays lorsqu'aucune limite n'est configurée.
+**Nouveau en 5.5** : l'adresse utilise le widget Google Places, et le champ Téléphone liste tous les pays lorsqu'aucune limite n'est configurée.
 
 ## 1. Configurer le champ Adresse internationale (`addressint`)
 
@@ -30,7 +30,7 @@ Le champ peut utiliser Google Maps ou Nominatim. Dans la configuration du champ 
 
 Les réglages `ac_types_default` et `ac_type_allowed_list` définissent les types d'adresses proposés : `All`, `geocode`, `address`, `establishment`, `(regions)`, `(cities)`. `ac_country_default` et `ac_country_allowed_list` limitent les pays.
 
-En 5.3, le formulaire utilise le widget **Google Places** (`PlaceAutocompleteElement`) : commencez à taper une adresse, sélectionnez une suggestion, puis les champs sont remplis automatiquement (adresse, ville, province, code postal, pays, latitude/longitude, URL). Changer le type d'autocomplétion dans le formulaire recharge les suggestions correspondantes.
+En 5.5, le formulaire utilise le widget **Google Places** (`PlaceAutocompleteElement`) : commencez à taper une adresse, sélectionnez une suggestion, puis les champs sont remplis automatiquement (adresse, ville, province, code postal, pays, latitude/longitude, URL). Changer le type d'autocomplétion dans le formulaire recharge les suggestions correspondantes.
 
 Si le pays proposé n'est pas autorisé, un avertissement **COUNTRY_NOT_ALLOWED_WARNING** / **PLEASE_USE_COUNTRIES** s'affiche et la valeur est refusée. Si Google ne trouve pas l'adresse : « Google could not look up this address. Try again or enter the address manually. »
 
@@ -52,7 +52,7 @@ Si le pays proposé n'est pas autorisé, un avertissement **COUNTRY_NOT_ALLOWED_
    - **Phone parts** (`use_phone`) : 1, 2 ou 3 parties (indicatif, zone, numéro) ;
    - **Max length**, **Size**, **Allow letters** ;
    - affichage du libellé, du code pays, du code zone et lien `tel:` (`add_tel_link`).
-2. En 5.3, si **aucun pays n'est autorisé**, le champ charge **tous les codes pays** disponibles : le sélecteur n'est plus vide (PR #1340).
+2. En 5.5, si **aucun pays n'est autorisé**, le champ charge **tous les codes pays** disponibles : le sélecteur n'est plus vide (PR #1340).
 3. Si un seul pays est autorisé, le sélecteur est verrouillé (`disabled` + `readonly`) et la valeur est conservée dans un champ caché.
 
 ### Normalisation des valeurs

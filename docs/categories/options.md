@@ -6,11 +6,20 @@ sidebar_position: 3
 
 FLEXIcontent categories add their own display, filtering, list and RSS settings on top of the standard Joomla! category fields. Open them from **Components → FLEXIcontent → Categories**.
 
-:::info Source
+:::info[Source]
 This page is generated from `admin/models/forms/category.xml` and the official FLEXIcontent 5.x language files.
 :::
 
 ## Basic
+
+#### Landing page and URLs
+
+| Option | Description | Type | Values | Default |
+| --- | --- | --- | --- | --- |
+| **Landing item**<br />`landing_item_id` | Display an item at the category address instead of the category listing. The item must have this category as its main category; a shared category uses the item associated with the visitor's language. Clear the selection to restore the listing. | `item` | — | — |
+| **Short child URLs**<br />`short_child_urls` | Use the article alias directly after this category's menu address, e.g. `/news/school-reopens`. Applies to items whose main category is this category, with or without a landing item. `No` keeps the site's existing URL settings. | `fcradio` | `0` = No<br />`1` = Yes | `0` (No) |
+
+See [Use a category landing item](../tutorials/category-landing-page.md).
 
 #### Category image
 
@@ -638,5 +647,6 @@ Please note that: **'Download hits'** order needs a **file** field
 | Option | Description | Type | Values | Default |
 | --- | --- | --- | --- | --- |
 | **Alt page title label**<br />`page_title` | Alt page title desc | `text` | — | — |
+| **Custom H1**<br />`custom_h1` | Replaces the title in the page H1. Accepts plain text and language string keys; only `<span class="…">` markup is allowed. Empty: use the category title. | `text` | — | — |
 | **Jauthor**<br />`author` | Metadata author desc | `text` | — | — |
 | **Search-engine robots**<br />`robots` | Indicate if robots of search-engines will include this content into their search index and if they will follow (aka index) links contained in this | `fcradio` | `—` = Use Global<br />`index, follow` = index, follow<br />`noindex, follow` = noindex, follow<br />`index, nofollow` = index, nofollow<br />`noindex, nofollow` = noindex, nofollow | — |

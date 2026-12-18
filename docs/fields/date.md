@@ -8,7 +8,7 @@ Date Field Plugin for FLEXIcontent
 
 *Plugin : `date` — Date / Timestamp / Publish Up-Down Dates*
 
-:::info Source
+:::info[Source]
 This page is generated from `plugins/flexicontent_fields/date/date.xml` and the official FLEXIcontent 5.x language files.
 :::
 

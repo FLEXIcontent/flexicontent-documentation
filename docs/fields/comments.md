@@ -6,7 +6,7 @@ sidebar_position: 11
 
 FLEXIcontent - Comments, a comment plugin with Discus and Facebook api comments for item view
 
-:::info Source
+:::info[Source]
 This page is generated from `plugins/flexicontent_fields/comments/comments.xml` and the official FLEXIcontent 5.x language files.
 :::
 

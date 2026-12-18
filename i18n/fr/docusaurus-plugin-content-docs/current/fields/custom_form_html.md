@@ -8,7 +8,7 @@ Plugin de marquage de groupe de champs pour FLEXIcontent. Ce champ marque le dé
 
 *Plugin : `custom_form_html` — HTML personnalisé / onglet de formulaire / fieldset*
 
-:::info Source
+:::info[Source]
 Cette page est générée depuis `plugins/flexicontent_fields/custom_form_html/custom_form_html.xml` et les fichiers de langue officiels de FLEXIcontent 5.x.
 :::
 

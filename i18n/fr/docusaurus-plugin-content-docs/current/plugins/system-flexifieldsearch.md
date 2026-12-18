@@ -8,7 +8,7 @@ FLEXIcontent fournit des plugins pour la recherche, le routage, les notification
 
 > Ajoute une barre de recherche en temps réel dans la vue d'édition de champ FlexiContent (administrateur).
 
-:::info Source
+:::info[Source]
 Cette page est générée depuis `plugins/system/flexifieldsearch/flexifieldsearch.xml` et les fichiers de langue officiels de FLEXIcontent 5.x.
 :::
 

@@ -8,7 +8,7 @@ Plugin des champ systèmes pour FLEXIcontent
 
 *Plugin : `core` — Champs cœur*
 
-:::info Source
+:::info[Source]
 Cette page est générée depuis `plugins/flexicontent_fields/core/core.xml` et les fichiers de langue officiels de FLEXIcontent 5.x.
 :::
 

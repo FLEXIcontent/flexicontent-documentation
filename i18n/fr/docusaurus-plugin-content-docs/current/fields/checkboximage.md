@@ -8,7 +8,7 @@ Plugin de champ 'Checkbox Image' pour FLEXIcontent
 
 *Plugin : `checkboximage` — Case à cocher avec image*
 
-:::info Source
+:::info[Source]
 Cette page est générée depuis `plugins/flexicontent_fields/checkboximage/checkboximage.xml` et les fichiers de langue officiels de FLEXIcontent 5.x.
 :::
 

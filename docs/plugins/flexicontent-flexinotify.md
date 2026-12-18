@@ -8,7 +8,7 @@ FLEXIcontent provides plugins for search, routing, notifications, editor buttons
 
 > Sends notifications to users favouring a content that has been updated. The author can select to notify users favouring the content. This is done after the author clicks save, and at most once per author session.
 
-:::info Source
+:::info[Source]
 This page is generated from `plugins/flexicontent/flexinotify/flexinotify.xml` and the official FLEXIcontent 5.x language files.
 :::
 

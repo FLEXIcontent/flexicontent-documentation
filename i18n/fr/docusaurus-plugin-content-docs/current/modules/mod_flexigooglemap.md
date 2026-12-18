@@ -8,7 +8,7 @@ FLEXIcontent fournit six modules frontend pour afficher des contenus, des catég
 
 > Module permettant d'afficher une carte Googlemap avec l'article en tant que marqueur, la position étant créée à partir des champs adresse de Flexicontent. Merci pour leur aide à Georgios Papadakis et Marc Studer
 
-:::info Source
+:::info[Source]
 Cette page est générée depuis `modules/mod_flexigooglemap/mod_flexigooglemap.xml` et les fichiers de langue officiels de FLEXIcontent 5.x.
 :::
 

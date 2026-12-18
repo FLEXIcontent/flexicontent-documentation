@@ -8,7 +8,7 @@ Radio Image Field Plugin for FLEXIcontent
 
 *Plugin : `radioimage` — Radio Image*
 
-:::info Source
+:::info[Source]
 This page is generated from `plugins/flexicontent_fields/radioimage/radioimage.xml` and the official FLEXIcontent 5.x language files.
 :::
 

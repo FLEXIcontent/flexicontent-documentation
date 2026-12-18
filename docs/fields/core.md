@@ -8,7 +8,7 @@ Core Fields Plugin for FLEXIcontent
 
 *Plugin : `core` — Core Fields*
 
-:::info Source
+:::info[Source]
 This page is generated from `plugins/flexicontent_fields/core/core.xml` and the official FLEXIcontent 5.x language files.
 :::
 

@@ -8,7 +8,7 @@ FLEXIcontent provides plugins for search, routing, notifications, editor buttons
 
 > OSMap Plugin for FLEXIcontent Component
 
-:::info Source
+:::info[Source]
 This page is generated from `plugins/osmap/com_flexicontent/com_flexicontent.xml` and the official FLEXIcontent 5.x language files.
 :::
 

@@ -8,7 +8,7 @@ Load a module or module position inside a content item
 
 *Plugin : `fcloadmodule` — Load Module / Module position*
 
-:::info Source
+:::info[Source]
 This page is generated from `plugins/flexicontent_fields/fcloadmodule/fcloadmodule.xml` and the official FLEXIcontent 5.x language files.
 :::
 

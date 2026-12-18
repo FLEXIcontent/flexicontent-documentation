@@ -8,7 +8,7 @@ description: Masquer, redimensionner, réorganiser et trier les colonnes des ges
 
 **Public** : rédacteurs, responsables de contenu et administrateurs.
 **Durée** : 5 minutes.
-**Nouveau en 5.3** : les mêmes outils de colonnes sont désormais disponibles dans 11 gestionnaires, avec redimensionnement, réorganisation et menu contextuel.
+**Nouveau en 5.5** : les mêmes outils de colonnes sont désormais disponibles dans 11 gestionnaires, avec redimensionnement, réorganisation et menu contextuel.
 
 Tous les gestionnaires FLEXIcontent affichent leurs résultats sous forme de tableau : **Items**, **Categories**, **Fields**, **Tags**, **File manager**, **Types**, **Templates**, **Groups**, **Users**, **Search** et **Reviews**. Vous pouvez adapter chaque tableau à votre façon de travailler.
 
@@ -75,7 +75,7 @@ Pour repartir de zéro : **Reset widths** (sans rechargement) ou **Reset columns
 
 Cliquez sur un en-tête pour trier la liste (par exemple `Created`, `Hits` ou `Rating`). Le bouton à côté de l'en-tête **Title** permet d'effacer la recherche en cours ; celui de **Status** efface le filtre d'état.
 
-### Compteurs de catégories et de tags (nouveau en 5.3)
+### Compteurs de catégories et de tags (nouveau en 5.5)
 
 Dans les colonnes **Categories** et **Tags**, une pastille bleue indique le nombre total d'éléments liés. Cliquez dessus pour filtrer immédiatement la liste sur cette catégorie ou ce tag.
 
@@ -97,7 +97,7 @@ Le réglage **Skip columns** masque définitivement certaines colonnes (`Languag
 
 Le bouton **Columns** donne accès à toutes les colonnes du gestionnaire : `Num`, `ID`, `Thumb`, `Title`, `Custom 1`, `Custom 2`, `State`, `Access`, `Language`, `Size`, `Hits`, `URL secure`, `Download stamping`, `Usage`, `Items`, `Uploader`, `Upload time`, `E-storage`, `Remove`.
 
-### Les colonnes Custom 1 / Custom 2 (nouveau en 5.3)
+### Les colonnes Custom 1 / Custom 2 (nouveau en 5.5)
 
 Ces colonnes n'existent que si la propriété correspondante est activée, globalement ou dans au moins un champ Fichier. Leur libellé est repris de la configuration ; si les champs utilisent des libellés différents, la colonne s'affiche comme **Custom 1** / **Custom 2** avec un info-bulle qui les liste.
 

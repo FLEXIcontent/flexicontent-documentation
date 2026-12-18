@@ -7,11 +7,11 @@ sidebar_position: 4
 
 Les modèles FLEXIcontent exposent des **positions de champs**. Dans l’éditeur de modèle de l’administration, les champs core et personnalisés peuvent être glissés dans ces positions. L’ordre enregistré est ensuite affiché par le modèle.
 
-:::info Source
-Basé sur FLEXIcontent 5.3 (`master`, commit `5bc85a46712b32fae5845a134d48083f71a55419`) : `admin/views/template/tmpl/default.php`, `admin/views/template/view.html.php`, `admin/assets/js/layout_editor.js`, `admin/controllers/templates.php`, `admin/models/template.php`, `site/classes/helpers/tmpl.php` et `site/classes/flexicontent.fields.php`.
+:::info[Source]
+Basé sur FLEXIcontent 5.5 (`master`, commit `5bc85a46712b32fae5845a134d48083f71a55419`) : `admin/views/template/tmpl/default.php`, `admin/views/template/view.html.php`, `admin/assets/js/layout_editor.js`, `admin/controllers/templates.php`, `admin/models/template.php`, `site/classes/helpers/tmpl.php` et `site/classes/flexicontent.fields.php`.
 :::
 
-:::caution Les positions de champs ne sont pas des positions de modules Joomla
+:::caution[Les positions de champs ne sont pas des positions de modules Joomla]
 Ce mécanisme assigne des **champs** FLEXIcontent à des emplacements du modèle. Les positions de modules Joomla sont un concept distinct. Voir [Positions de modules](#positions-de-modules) ci-dessous.
 :::
 

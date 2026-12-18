@@ -8,7 +8,7 @@ FLEXIcontent provides six frontend modules for displaying items, categories, sea
 
 > This module displays a list of categories from one parent category.
 
-:::info Source
+:::info[Source]
 This page is generated from `modules/mod_flexicategories/mod_flexicategories.xml` and the official FLEXIcontent 5.x language files.
 :::
 

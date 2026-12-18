@@ -8,7 +8,7 @@ Select List Multiple Field Plugin for FLEXIcontent
 
 *Plugin : `selectmultiple` — Select Multiple*
 
-:::info Source
+:::info[Source]
 This page is generated from `plugins/flexicontent_fields/selectmultiple/selectmultiple.xml` and the official FLEXIcontent 5.x language files.
 :::
 

@@ -8,7 +8,7 @@ Les champs sont les types de contenus personnalisés de FLEXIcontent. Chaque typ
 
 Ajoutez un champ depuis **Composants → FLEXIcontent → Champs**, puis choisissez son type. Les options disponibles dépendent du type sélectionné.
 
-:::info Source
+:::info[Source]
 Ces pages sont générées depuis les manifests XML des plugins de champs et les fichiers de langue officiels anglais et français de FLEXIcontent 5.x.
 :::
 
@@ -69,6 +69,8 @@ Ces pages sont générées depuis les manifests XML des plugins de champs et les
 | Type | Description | Options |
 | --- | --- | --- |
 | [Commentaires](./comments.md) | FLEXIcontent - Commentaires, un plugin de commentaire via les apps Disqus et Facebook pour la vue contenu | 19 |
+| [Commentaires / Questions](./discussion.md) | Commentaires ou questions en fil avec modération, likes, réactions emoji et traduction automatique | 36 |
+| [Actions sur l’élément](./item_actions.md) | Boutons imprimer, e-mail, PDF, modifier, état, supprimer et approbation placés par un champ | 18 |
 | [Champs cœur (Joomla)](./core.md) | Plugin des champ systèmes pour FLEXIcontent | 610 |
 | [Propriété cœur](./coreprops.md) | Plugin de placement des propriétés cœur du formulaire de contenu pour FLEXIcontent. Ce champ définit l’emplacement de la propriété cœur dans le formulaire… | 85 |
 | [HTML personnalisé / onglet de formulaire](./custom_form_html.md) | Plugin de marquage de groupe de champs pour FLEXIcontent. Ce champ marque le début/la fin des groupes de champs dans le formulaire de modification… | 9 |

@@ -8,7 +8,7 @@ Image Field Plugin for FLEXIcontent
 
 *Plugin : `image` — Image or Gallery*
 
-:::info Source
+:::info[Source]
 This page is generated from `plugins/flexicontent_fields/image/image.xml` and the official FLEXIcontent 5.x language files.
 :::
 

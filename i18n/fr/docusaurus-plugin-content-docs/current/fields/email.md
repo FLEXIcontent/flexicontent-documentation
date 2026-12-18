@@ -8,7 +8,7 @@ Plugin de champ 'Email' pour FLEXIcontent
 
 *Plugin : `email` — Email*
 
-:::info Source
+:::info[Source]
 Cette page est générée depuis `plugins/flexicontent_fields/email/email.xml` et les fichiers de langue officiels de FLEXIcontent 5.x.
 :::
 

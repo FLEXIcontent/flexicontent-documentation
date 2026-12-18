@@ -6,7 +6,7 @@ sidebar_position: 3
 
 Un type de contenu définit les champs, les règles de rédaction et les paramètres d’affichage disponibles pour une catégorie de contenus. Ouvrez un type depuis **Composants → FLEXIcontent → Types de contenu**.
 
-:::info Source
+:::info[Source]
 Cette page est générée depuis `admin/models/forms/type.xml` et les fichiers de langue officiels de FLEXIcontent 5.x.
 :::
 
@@ -390,6 +390,7 @@ Cette page est générée depuis `admin/models/forms/type.xml` et les fichiers d
 
 | Option | Description | Type | Valeurs | Défaut |
 | --- | --- | --- | --- | --- |
+| **Modèle H1**<br />`h1_template` | Construit le H1 des contenus de ce type. Accepte du texte brut, des clés de langue, des espaces réservés `{field_name}` et le balisage `<span class="…">`. Le H1 personnalisé du contenu est prioritaire. Vide : utiliser le titre du contenu. | `text` | — | — |
 | **Tag canonique**<br />`add_canonical` | Ajouter une balise meta canonique dans le code source de vos pages, cela aide les moteurs de recherche à identifier une page visualisée via des URL différentes et lui donner meilleur rang, en ne l'indexant pas plusieurs fois | `radio` | `—` = Paramètres globaux<br />`0` = Non<br />`1` = Oui | — |
 | **Robots des moteurs de recherche**<br />`robots` | Indiquer si les robots des moteurs de recherche vont ajouter ce contenu dans leur base de données et s'ils doivent suivre (respectivement indexer) les liens qui y figurent | `radio` | `—` = Par défaut de Joomla!<br />`index, follow` = index, follow<br />`noindex, follow` = noindex, follow<br />`index, nofollow` = index, nofollow<br />`noindex, nofollow` = noindex, nofollow | — |
 

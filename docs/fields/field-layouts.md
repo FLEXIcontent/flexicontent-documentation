@@ -7,8 +7,8 @@ sidebar_position: 3
 
 A **field layout** controls the HTML of one field. It is not the same as an item or category template: the item template decides *where* a field is displayed; the field layout decides *how its value or form input is rendered*.
 
-:::info Source
-Based on FLEXIcontent 5.3 (`master`, commit `5bc85a46712b32fae5845a134d48083f71a55419`), especially `admin/helpers/fcfield/parentfield.php`, `admin/elements/fcfilelist.php`, `admin/elements/fclayout.php` and the bundled `plugins/flexicontent_fields/*/tmpl/` layouts.
+:::info[Source]
+Based on FLEXIcontent 5.5 (`master`, commit `5bc85a46712b32fae5845a134d48083f71a55419`), especially `admin/helpers/fcfield/parentfield.php`, `admin/elements/fcfilelist.php`, `admin/elements/fclayout.php` and the bundled `plugins/flexicontent_fields/*/tmpl/` layouts.
 :::
 
 :::tip

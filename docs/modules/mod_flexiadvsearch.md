@@ -8,8 +8,12 @@ FLEXIcontent provides six frontend modules for displaying items, categories, sea
 
 > This module displays a simple search form that links to FLEXIcontent search view
 
-:::info Source
+:::info[Source]
 This page is generated from `modules/mod_flexiadvsearch/mod_flexiadvsearch.xml` and the official FLEXIcontent 5.x language files.
+:::
+
+:::note[After 5.5]
+The module no longer loads jQuery; its JavaScript uses native browser APIs. Custom module layouts should not depend on jQuery being present.
 :::
 
 ## Basic

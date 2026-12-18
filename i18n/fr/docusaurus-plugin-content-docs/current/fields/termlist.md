@@ -8,7 +8,7 @@ FLEXI_FIELD_TERMLIST
 
 *Plugin : `termlist` — Liste de termes*
 
-:::info Source
+:::info[Source]
 Cette page est générée depuis `plugins/flexicontent_fields/termlist/termlist.xml` et les fichiers de langue officiels de FLEXIcontent 5.x.
 :::
 

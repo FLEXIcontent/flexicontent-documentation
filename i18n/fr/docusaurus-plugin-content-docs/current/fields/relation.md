@@ -6,7 +6,7 @@ sidebar_position: 28
 
 Plugin de champ pour FLEXIcontent - Relation
 
-:::info Source
+:::info[Source]
 Cette page est générée depuis `plugins/flexicontent_fields/relation/relation.xml` et les fichiers de langue officiels de FLEXIcontent 5.x.
 :::
 

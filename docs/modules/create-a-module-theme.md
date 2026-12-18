@@ -9,8 +9,8 @@ In FLEXIcontent, a module **theme** is called a **layout**. It is a PHP file, op
 
 This guide shows the upgrade-safe method: put the custom layout in the active Joomla template. It applies to all FLEXIcontent modules; the examples use `mod_flexicontent`.
 
-:::info Source
-Based on FLEXIcontent 5.3 (`master`, commit `5bc85a46712b32fae5845a134d48083f71a55419`), especially `modules/mod_flexicontent/mod_flexicontent.xml`, `modules/mod_flexicontent/mod_flexicontent.php`, `modules/mod_flexicontent/helper.php`, `admin/elements/fclayout.php` and `admin/controllers/templates.raw.php`.
+:::info[Source]
+Based on FLEXIcontent 5.5 (`master`, commit `5bc85a46712b32fae5845a134d48083f71a55419`), especially `modules/mod_flexicontent/mod_flexicontent.xml`, `modules/mod_flexicontent/mod_flexicontent.php`, `modules/mod_flexicontent/helper.php`, `admin/elements/fclayout.php` and `admin/controllers/templates.raw.php`.
 :::
 
 ## Terminology

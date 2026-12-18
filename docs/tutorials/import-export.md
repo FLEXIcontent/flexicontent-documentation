@@ -8,7 +8,7 @@ description: Export items to CSV, import items and tags, and handle common pitfa
 
 **Audience**: administrators and content managers.  
 **Time**: 15 minutes.  
-**New in 5.3**: re-import of native export, exact filename matching, corrected CSV values/separators, tag import without duplicates with exportable report.
+**New in 5.5**: re-import of native export, exact filename matching, corrected CSV values/separators, tag import without duplicates with exportable report.
 
 FLEXIcontent can import and export items as CSV, and import tag lists. These operations are sensitive: work on a backup first.
 
@@ -35,7 +35,7 @@ The backend button is shown when the global setting `show_csvbutton_be` is enabl
 Fields the user cannot access are exported as empty cells: columns remain present, but their content is hidden. Category exports follow the same rules.
 
 :::note
-In 5.3, exported category values, field quoting and diagnostics were fixed.
+In 5.5, exported category values, field quoting and diagnostics were fixed.
 :::
 
 ## 2. Import items from CSV
@@ -58,7 +58,7 @@ In 5.3, exported category values, field quoting and diagnostics were fixed.
   - `tags_names`: comma-separated names;
   - `tags_raw`: tag IDs.
   Names are cleaned, deduplicated, then created if they do not exist yet.
-- **Missing files**: in 5.3, local file lookup is **exact** (`2025-report.pdf` no longer matches `report.pdf`). This allows re-importing a native FLEXIcontent export.
+- **Missing files**: in 5.5, local file lookup is **exact** (`2025-report.pdf` no longer matches `report.pdf`). This allows re-importing a native FLEXIcontent export.
 
 :::tip
 The import form keeps entered data when returning after an error, and steps beyond the first no longer crash on PHP 8.1+.
@@ -73,12 +73,12 @@ The import form keeps entered data when returning after an error, and steps beyo
 
 Import requires the right to create tags (`CanCreateTags`) and a valid Joomla token.
 
-### Import report (5.3)
+### Import report (5.5)
 
 PR #1453 adds an **import report**: tags are grouped into `created`, `existing` and `failed`, each group offers ID copy buttons, a CSV export of the result and tag match checks. Duplicate entries in the list are ignored.
 
-:::caution Deployment check
-This report is part of the 5.3 history, but in some working copies the file `admin/views/tags/tmpl/import_report.php` and related display code may have been removed. If the report does not appear after import, verify the repository state (`git status`) before documenting it as available.
+:::caution[Deployment check]
+This report is part of the 5.5 history, but in some working copies the file `admin/views/tags/tmpl/import_report.php` and related display code may have been removed. If the report does not appear after import, verify the repository state (`git status`) before documenting it as available.
 :::
 
 ## 4. Go further: attachments and rights

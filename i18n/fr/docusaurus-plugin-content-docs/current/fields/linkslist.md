@@ -8,7 +8,7 @@ Plugin de champ 'Lien list' pour FLEXIcontent
 
 *Plugin : `linkslist` — Liste HTML d’URL / ancres / liens JS*
 
-:::info Source
+:::info[Source]
 Cette page est générée depuis `plugins/flexicontent_fields/linkslist/linkslist.xml` et les fichiers de langue officiels de FLEXIcontent 5.x.
 :::
 

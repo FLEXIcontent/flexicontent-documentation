@@ -8,7 +8,7 @@ Champ de barre d’outils pour FLEXIcontent
 
 *Plugin : `toolbar` — Barre d’outils*
 
-:::info Source
+:::info[Source]
 Cette page est générée depuis `plugins/flexicontent_fields/toolbar/toolbar.xml` et les fichiers de langue officiels de FLEXIcontent 5.x.
 :::
 

@@ -8,8 +8,12 @@ FLEXIcontent fournit six modules frontend pour afficher des contenus, des catég
 
 > Ce module affiche un formulaire de filtrage pour les vues liste d'articles type (catégorie, auteur, mots clés, etc)
 
-:::info Source
+:::info[Source]
 Cette page est générée depuis `modules/mod_flexifilter/mod_flexifilter.xml` et les fichiers de langue officiels de FLEXIcontent 5.x.
+:::
+
+:::note[Après 5.5]
+Le module ne charge plus jQuery. L’état de l’accordéon et le défilement vers une ancre utilisent du JavaScript natif, et les listes de filtres utilisent un défilement CSS natif au lieu de mCustomScrollbar. Les mises en page personnalisées du module ne doivent pas reposer sur ces bibliothèques.
 :::
 
 ## Basique

@@ -8,7 +8,7 @@ Ce champ ajoute les informations d'adresse aux éléments. Inclut des champs dé
 
 *Plugin : `addressint` — Adresse internationale / Google Maps*
 
-:::info Source
+:::info[Source]
 Cette page est générée depuis `plugins/flexicontent_fields/addressint/addressint.xml` et les fichiers de langue officiels de FLEXIcontent 5.x.
 :::
 

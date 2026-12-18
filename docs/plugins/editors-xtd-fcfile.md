@@ -8,6 +8,6 @@ FLEXIcontent provides plugins for search, routing, notifications, editor buttons
 
 > Displays a button in textarea editor for inserting links to Flexicontent files. Displays a popup allowing you to choose the file.
 
-:::info Source
+:::info[Source]
 This page is generated from `plugins/editors-xtd/fcfile/fcfile.xml` and the official FLEXIcontent 5.x language files.
 :::

@@ -8,7 +8,7 @@ Plugin de champ 'Radio' pour FLEXIcontent
 
 *Plugin : `radio` — Radio*
 
-:::info Source
+:::info[Source]
 Cette page est générée depuis `plugins/flexicontent_fields/radio/radio.xml` et les fichiers de langue officiels de FLEXIcontent 5.x.
 :::
 

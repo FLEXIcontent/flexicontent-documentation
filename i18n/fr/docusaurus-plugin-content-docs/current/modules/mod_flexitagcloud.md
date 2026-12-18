@@ -8,7 +8,7 @@ FLEXIcontent fournit six modules frontend pour afficher des contenus, des catég
 
 > Module de nuage de mots clés pour FLEXIcontent
 
-:::info Source
+:::info[Source]
 Cette page est générée depuis `modules/mod_flexitagcloud/mod_flexitagcloud.xml` et les fichiers de langue officiels de FLEXIcontent 5.x.
 :::
 

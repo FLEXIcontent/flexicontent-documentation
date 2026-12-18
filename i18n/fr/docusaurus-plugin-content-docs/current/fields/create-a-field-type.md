@@ -9,8 +9,8 @@ Un **type de champ** est un plugin Joomla du groupe `flexicontent_fields`. Il fo
 
 N’écrivez un nouveau type de champ que lorsqu’un type existant associé à un [layout de champ](./field-layouts.md) ne suffit pas. Si vous voulez simplement ajouter un champ d’un type existant, suivez [Créer un champ](./create-a-field.md).
 
-:::info Source
-Basé sur FLEXIcontent 5.3 (`master`, commit `5bc85a46712b32fae5845a134d48083f71a55419`), notamment `plugins/flexicontent_fields/text/`, `admin/helpers/fcfield/parentfield.php`, `admin/models/field.php`, `admin/models/parentclassitem.php`, `site/classes/helpers/flexiutilities.php` et `site/classes/helpers/db.php`.
+:::info[Source]
+Basé sur FLEXIcontent 5.5 (`master`, commit `5bc85a46712b32fae5845a134d48083f71a55419`), notamment `plugins/flexicontent_fields/text/`, `admin/helpers/fcfield/parentfield.php`, `admin/models/field.php`, `admin/models/parentclassitem.php`, `site/classes/helpers/flexiutilities.php` et `site/classes/helpers/db.php`.
 :::
 
 ## Ce que vous créez

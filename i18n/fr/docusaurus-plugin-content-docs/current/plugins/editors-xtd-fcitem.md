@@ -8,6 +8,6 @@ FLEXIcontent fournit des plugins pour la recherche, le routage, les notification
 
 > Affiche un bouton dans l'éditeur de texte pour l'insertion de liens vers les éléments Flexicontent. Affiche une popup vous permettant de choisir l'élément.
 
-:::info Source
+:::info[Source]
 Cette page est générée depuis `plugins/editors-xtd/fcitem/fcitem.xml` et les fichiers de langue officiels de FLEXIcontent 5.x.
 :::

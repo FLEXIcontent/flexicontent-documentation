@@ -8,7 +8,7 @@ Charger un module ou une position de module dans un contenu
 
 *Plugin : `fcloadmodule` — Charger un module / une position de module*
 
-:::info Source
+:::info[Source]
 Cette page est générée depuis `plugins/flexicontent_fields/fcloadmodule/fcloadmodule.xml` et les fichiers de langue officiels de FLEXIcontent 5.x.
 :::
 

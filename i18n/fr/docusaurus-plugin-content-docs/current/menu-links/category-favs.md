@@ -6,7 +6,7 @@ sidebar_position: 4
 
 Seules les options propres à cette vue sont listées ci-dessous. Toutes les autres options sont décrites dans [Vues catégorie — options communes](./category-common.md).
 
-:::info Source
+:::info[Source]
 Cette page est générée depuis `site/views/category/tmpl/favs.xml` et les fichiers de langue officiels de FLEXIcontent 5.x.
 :::
 

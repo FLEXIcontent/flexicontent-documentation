@@ -8,7 +8,7 @@ Links List Field Plugin for FLEXIcontent
 
 *Plugin : `linkslist` — HTML list of URLs/Anchors/JS links*
 
-:::info Source
+:::info[Source]
 This page is generated from `plugins/flexicontent_fields/linkslist/linkslist.xml` and the official FLEXIcontent 5.x language files.
 :::
 

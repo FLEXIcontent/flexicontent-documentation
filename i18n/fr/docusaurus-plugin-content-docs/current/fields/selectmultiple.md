@@ -8,7 +8,7 @@ Plugin de champ 'Liste de sélection multiple' pour FLEXIcontent
 
 *Plugin : `selectmultiple` — Sélection multiple*
 
-:::info Source
+:::info[Source]
 Cette page est générée depuis `plugins/flexicontent_fields/selectmultiple/selectmultiple.xml` et les fichiers de langue officiels de FLEXIcontent 5.x.
 :::
 

@@ -6,7 +6,7 @@ sidebar_position: 10
 
 Publication states, permissions and the editorial workflow.
 
-:::info Source
+:::info[Source]
 This page is generated from `admin/config.xml` and the official `en-GB.com_flexicontent.ini` / `fr-FR.com_flexicontent.ini` language files of FLEXIcontent 5.x.
 :::
 
@@ -104,3 +104,48 @@ Notification emails use Joomla's mail templates. Edit the subject and body of ea
 | **Extra custom text**<br />`text_notify_existing_reviewal` | Enter an extra custom text to include in the notification email. **NOTE**: This will be filtered as a language string (via JText) | — | — |
 
 #### Workflow
+
+### Features added after 5.5
+
+#### Review notifications
+
+| Option | Description | Values | Default |
+| --- | --- | --- | --- |
+| **Enable review notifications**<br />`enable_review_notifications` | Email recipients when a visitor submits or edits a review. A sending failure never prevents the review from being saved. | `0` = No<br />`1` = Yes | `0` (No) |
+| **New reviews**<br />`rv_notify_new` | Send an email for a new review. | `0` = No<br />`1` = Yes | `1` (Yes) |
+| **Edited reviews**<br />`rv_notify_edited` | Send an email when an existing review is edited. | `0` = No<br />`1` = Yes | `0` (No) |
+| **Which reviews**<br />`rv_notify_scope` | Report all reviews or only those waiting for approval. | `0` = All<br />`1` = Only pending | `0` (All) |
+| **User groups / user list**<br />`usergrps_notify_review`, `userlist_notify_review` | Recipients; the user list accepts IDs or usernames separated by commas. | — | — |
+| **Send emails as BCC**<br />`rv_nf_send_as_bcc` | Hide recipients and use the site administrator address as main recipient. | `0` = No<br />`1` = Yes | `1` (Yes) |
+| **Extra custom text**<br />`text_notify_review` | Added to the mail template through `{NOTIFY_TEXT}`. | — | — |
+
+Templates: **Review submitted** and **Review edited** in **System → Mail Templates**. See [Multilingual reviews and machine translation](../tutorials/machine-translation.md).
+
+#### Comment and question notifications
+
+| Option | Description | Values | Default |
+| --- | --- | --- | --- |
+| **Enable discussion notifications**<br />`enable_discussion_notifications` | Email moderators about visitor comments and replies. | `0` = No<br />`1` = Yes | `0` (No) |
+| **New comments and questions**<br />`dc_notify_new` | Send an email for a new comment/question. | `0` = No<br />`1` = Yes | `1` (Yes) |
+| **Replies and answers**<br />`dc_notify_replies` | Send an email for replies; backend replies by managers are excluded. | `0` = No<br />`1` = Yes | `1` (Yes) |
+| **Which comments**<br />`dc_notify_scope` | All comments or only those waiting for approval. | `0` = All<br />`1` = Only pending | `0` (All) |
+| **User groups / user list**<br />`usergrps_notify_discussion`, `userlist_notify_discussion` | Recipients. | — | — |
+| **Send emails as BCC**<br />`dc_nf_send_as_bcc` | Hide recipient addresses. | `0` = No<br />`1` = Yes | `1` (Yes) |
+
+Templates: **Comment or question submitted** and **Reply or answer submitted**. See [Comments and questions](../tutorials/comments-and-questions.md).
+
+#### Collaboration email and expiry notifications
+
+Moved out of Flexisyspro into core by PR [#1554](https://github.com/FLEXIcontent/flexicontent-cck/pull/1554).
+
+| Option | Description | Values | Default |
+| --- | --- | --- | --- |
+| **Collaborate by email**<br />`enable_collaboration_email` | Let editors email a co-author a link to edit an item. Requires item-edit permission on both sides. | `0` = No<br />`1` = Yes | `0` (No) |
+| **Item expiry emails**<br />`expiration_notifications` | Check published items at page load, at most once every 15 minutes. | `0` = No<br />`1` = Yes | `0` (No) |
+| **Days before or after expiry**<br />`expiration_notify_days` | Comma-separated offsets; negative values are after expiry. | — | `30,15,7,2,0,-1` |
+| **Notify the item owner**<br />`expiration_notify_owner` | Email the owner as well as groups. | `0` = No<br />`1` = Yes | `1` (Yes) |
+| **Notify these user groups**<br />`expiration_notify_groups` | Additional recipients. | — | — |
+| **Hide group email addresses using BCC**<br />`expiration_send_as_bcc` | Main recipient is set below or defaults to the site sender. | `0` = No<br />`1` = Yes | `1` (Yes) |
+| **Main recipient for BCC**<br />`expiration_main_recipient` | Overrides the site sender address. | — | — |
+
+See [Flexisyspro features now in core](../tutorials/flexisyspro-to-core.md).

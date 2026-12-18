@@ -6,7 +6,7 @@ sidebar_position: 3
 
 A content type defines the fields, authoring rules and display settings available to a category of items. Open a type from **Components → FLEXIcontent → Content Types**.
 
-:::info Source
+:::info[Source]
 This page is generated from `admin/models/forms/type.xml` and the official FLEXIcontent 5.x language files.
 :::
 
@@ -390,6 +390,7 @@ This page is generated from `admin/models/forms/type.xml` and the official FLEXI
 
 | Option | Description | Type | Values | Default |
 | --- | --- | --- | --- | --- |
+| **H1 template**<br />`h1_template` | Builds the H1 of items of this type. Accepts plain text, language keys, `{field_name}` placeholders and `<span class="…">` markup. An item's own Custom H1 has priority. Empty: use the item title. | `text` | — | — |
 | **Rel canonical tag**<br />`add_canonical` | Add a rel canonical meta tag into the source code of your pages, this helps search engines identify a page being viewed via different URLs, and give it better rank, by not indexing it multiple times | `radio` | `—` = Use Global<br />`0` = No<br />`1` = Yes | — |
 | **Search-engine robots**<br />`robots` | Indicate if robots of search-engines will include this content into their search index and if they will follow (aka index) links contained in this | `radio` | `—` = Joomla's default<br />`index, follow` = index, follow<br />`noindex, follow` = noindex, follow<br />`index, nofollow` = index, nofollow<br />`noindex, nofollow` = noindex, nofollow | — |
 

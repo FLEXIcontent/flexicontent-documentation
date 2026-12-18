@@ -8,7 +8,7 @@ Plugin de champ 'Email' pour FLEXIcontent
 
 *Plugin : `account_via_submit` — User account via submit*
 
-:::info Source
+:::info[Source]
 Cette page est générée depuis `plugins/flexicontent_fields/account_via_submit/account_via_submit.xml` et les fichiers de langue officiels de FLEXIcontent 5.x.
 :::
 

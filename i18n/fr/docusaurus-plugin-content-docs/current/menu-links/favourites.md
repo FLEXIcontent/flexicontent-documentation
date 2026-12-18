@@ -6,7 +6,7 @@ sidebar_position: 12
 
 
 
-:::info Source
+:::info[Source]
 Cette page est générée depuis `site/views/favourites/tmpl/default.xml` et les fichiers de langue officiels de FLEXIcontent 5.x.
 :::
 

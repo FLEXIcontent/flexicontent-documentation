@@ -8,7 +8,7 @@ FLEXIcontent provides plugins for search, routing, notifications, editor buttons
 
 > FLEXIcontent System Plugin
 
-:::info Source
+:::info[Source]
 This page is generated from `plugins/system/flexisystem/flexisystem.xml` and the official FLEXIcontent 5.x language files.
 :::
 

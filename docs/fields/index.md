@@ -8,7 +8,7 @@ Fields are the custom content types of FLEXIcontent. Each type is provided by a 
 
 Add a field from **Components → FLEXIcontent → Fields**, then choose its type. The available options depend on the selected type.
 
-:::info Source
+:::info[Source]
 These pages are generated from the field plugin XML manifests and the official English and French language files of FLEXIcontent 5.x.
 :::
 
@@ -69,6 +69,8 @@ These pages are generated from the field plugin XML manifests and the official E
 | Type | Description | Options |
 | --- | --- | --- |
 | [Comments](./comments.md) | FLEXIcontent - Comments, a comment plugin with Discus and Facebook api comments for item view | 19 |
+| [Comments / Questions](./discussion.md) | Threaded comments or questions with moderation, likes, emoji reactions and machine translation | 36 |
+| [Item actions](./item_actions.md) | Print, email, PDF, edit, state, delete and approval buttons placed by a field | 18 |
 | [Core fields (Joomla)](./core.md) | Core Fields Plugin for FLEXIcontent | 610 |
 | [Core property](./coreprops.md) | Item Form CORE property placer Plugin for FLEXIcontent. This field is used to define the place that the CORE property will appear in Item… | 85 |
 | [Custom HTML / form tab](./custom_form_html.md) | Form Field Group Marker Field Plugin for FLEXIcontent. This field is used to mark the start/end of FLEXIcontent field groups in ITEM edit… | 9 |

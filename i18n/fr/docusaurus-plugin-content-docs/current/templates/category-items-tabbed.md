@@ -6,7 +6,7 @@ sidebar_position: 8
 
 
 
-:::info Source
+:::info[Source]
 Cette page est générée depuis `site/templates/items/tabbed-category.xml` et les fichiers de langue officiels de FLEXIcontent 5.x.
 :::
 

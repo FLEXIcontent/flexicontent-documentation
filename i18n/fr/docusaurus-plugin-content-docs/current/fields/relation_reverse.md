@@ -8,7 +8,7 @@ Plugin de champ 'Relation Reverse' pour FLEXIcontent
 
 *Plugin : `relation_reverse` — Relation inverse*
 
-:::info Source
+:::info[Source]
 Cette page est générée depuis `plugins/flexicontent_fields/relation_reverse/relation_reverse.xml` et les fichiers de langue officiels de FLEXIcontent 5.x.
 :::
 

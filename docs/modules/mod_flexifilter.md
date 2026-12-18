@@ -8,8 +8,12 @@ FLEXIcontent provides six frontend modules for displaying items, categories, sea
 
 > This module displays a form that filters the item listing of category-based views (category, author, tags, etc)
 
-:::info Source
+:::info[Source]
 This page is generated from `modules/mod_flexifilter/mod_flexifilter.xml` and the official FLEXIcontent 5.x language files.
+:::
+
+:::note[After 5.5]
+The module no longer loads jQuery. Accordion state and scroll-to-anchor use native JavaScript, and filter lists use a native CSS scroller instead of mCustomScrollbar. Custom module layouts should not rely on those libraries.
 :::
 
 ## Basic

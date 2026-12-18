@@ -6,7 +6,7 @@ sidebar_position: 11
 
 Columns and format used when exporting items to CSV.
 
-:::info Source
+:::info[Source]
 This page is generated from `admin/config.xml` and the official `en-GB.com_flexicontent.ini` / `fr-FR.com_flexicontent.ini` language files of FLEXIcontent 5.x.
 :::
 
@@ -42,3 +42,10 @@ This page is generated from `admin/config.xml` and the official `en-GB.com_flexi
 | --- | --- | --- | --- |
 | **Multivalue separator**<br />`csv_export_field_multivalue_sep` | By defaut %% | — | `%%` |
 | **Multi-property separator**<br />`csv_export_field_mprop_sep` | Fields that have multiple properties per value | — | `!!` |
+
+## Changes after 5.5
+
+- Filtered CSV export now runs in batches through the Items model. The current list filters, ordering and pagination are kept between batches, including the Items title filter when no search scope is selected (PR [#1554](https://github.com/FLEXIcontent/flexicontent-cck/pull/1554), [#1532](https://github.com/FLEXIcontent/flexicontent-cck/pull/1532)).
+- Category view settings are also applied to CSV exports and author profiles (PR [#1553](https://github.com/FLEXIcontent/flexicontent-cck/pull/1553)).
+- When no fields are configured for export, the interface now explains why (PR [#1526](https://github.com/FLEXIcontent/flexicontent-cck/pull/1526)).
+- Import mappings and automatic values work in core; Flexisyspro is no longer required. See [Flexisyspro features now in core](../tutorials/flexisyspro-to-core.md) and [Import and export content](../tutorials/import-export.md).

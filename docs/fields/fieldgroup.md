@@ -8,7 +8,7 @@ Fieldgroup Field Plugin for FLEXIcontent
 
 *Plugin : `fieldgroup` — Fieldgroup*
 
-:::info Source
+:::info[Source]
 This page is generated from `plugins/flexicontent_fields/fieldgroup/fieldgroup.xml` and the official FLEXIcontent 5.x language files.
 :::
 

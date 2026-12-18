@@ -8,7 +8,7 @@ Plugin de champ 'Weblink' pour FLEXIcontent
 
 *Plugin : `weblink` — Lien web*
 
-:::info Source
+:::info[Source]
 Cette page est générée depuis `plugins/flexicontent_fields/weblink/weblink.xml` et les fichiers de langue officiels de FLEXIcontent 5.x.
 :::
 

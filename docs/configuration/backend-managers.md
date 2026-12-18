@@ -6,7 +6,7 @@ sidebar_position: 12
 
 Layout of the item, field, type, category and file management screens.
 
-:::info Source
+:::info[Source]
 This page is generated from `admin/config.xml` and the official `en-GB.com_flexicontent.ini` / `fr-FR.com_flexicontent.ini` language files of FLEXIcontent 5.x.
 :::
 

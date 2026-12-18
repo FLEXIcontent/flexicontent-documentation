@@ -8,6 +8,6 @@ FLEXIcontent fournit des plugins pour la recherche, le routage, les notification
 
 > Affiche un bouton dans l'éditeur de texte pour insérer des liens vers des fichiers Flexicontent. Affiche une fenêtre contextuelle vous permettant de choisir le fichier.
 
-:::info Source
+:::info[Source]
 Cette page est générée depuis `plugins/editors-xtd/fcfile/fcfile.xml` et les fichiers de langue officiels de FLEXIcontent 5.x.
 :::

@@ -8,7 +8,7 @@ FLEXIcontent provides plugins for search, routing, notifications, editor buttons
 
 > FLEXIcontent alternative to standard pagebreak plugin (offers instant javascript pagination and other alternatives). Allow the creation of a paginated article with optional table of contents. Insert page breaks through the use of the page break button normaly found in beneath the text panel in an Article. The page break will be displayed in the text window as a simple horizontal line. The text…
 
-:::info Source
+:::info[Source]
 This page is generated from `plugins/content/flexibreak/flexibreak.xml` and the official FLEXIcontent 5.x language files.
 :::
 

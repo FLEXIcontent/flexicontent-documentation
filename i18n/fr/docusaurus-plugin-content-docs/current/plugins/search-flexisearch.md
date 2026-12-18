@@ -8,7 +8,7 @@ FLEXIcontent fournit des plugins pour la recherche, le routage, les notification
 
 > Le plugin de recherche standard de FLEXIcontent peut rechercher des données Flexicontent : Titre, description, tags, texte **NOTE : Vous devez désactiver tous les autres plugins Article Contenu de recherche de JOOMLA (contenu, pas les plugins pour tout autre type de contenu de site) .
 
-:::info Source
+:::info[Source]
 Cette page est générée depuis `plugins/search/flexisearch/flexisearch.xml` et les fichiers de langue officiels de FLEXIcontent 5.x.
 :::
 

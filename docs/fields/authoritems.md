@@ -8,7 +8,7 @@ Author Items Field Plugin for FLEXIcontent
 
 *Plugin : `authoritems` — Author Items*
 
-:::info Source
+:::info[Source]
 This page is generated from `plugins/flexicontent_fields/authoritems/authoritems.xml` and the official FLEXIcontent 5.x language files.
 :::
 

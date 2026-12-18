@@ -8,7 +8,7 @@ FLEXIcontent fournit des plugins pour la recherche, le routage, les notification
 
 > Plugin de recherche avancé de FLEXIcontent. En plus du titre et de la description du contenu, il est possible de rechercher dans tous les champs indexables de FLEXIcontent comme like les tags, les champs de texte, les champs images (ex:leur description), etc... **Remarque : Vous devez désactiver tous les autres plugins de recherche concernant les Articles**.
 
-:::info Source
+:::info[Source]
 Cette page est générée depuis `plugins/search/flexiadvsearch/flexiadvsearch.xml` et les fichiers de langue officiels de FLEXIcontent 5.x.
 :::
 

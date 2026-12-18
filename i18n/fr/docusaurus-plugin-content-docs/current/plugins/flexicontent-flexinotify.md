@@ -8,7 +8,7 @@ FLEXIcontent fournit des plugins pour la recherche, le routage, les notification
 
 > Envoie des notifications aux utilisateurs en favorisant un contenu qui a été mis à jour. L'auteur peut choisir d'informer les utilisateurs privilégiant le contenu. Ceci est fait après que l'auteur clique sur Enregistrer, et au plus une fois par session de l'auteur.
 
-:::info Source
+:::info[Source]
 Cette page est générée depuis `plugins/flexicontent/flexinotify/flexinotify.xml` et les fichiers de langue officiels de FLEXIcontent 5.x.
 :::
 

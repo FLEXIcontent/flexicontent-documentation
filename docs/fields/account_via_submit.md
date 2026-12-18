@@ -6,7 +6,7 @@ sidebar_position: 5
 
 Email Field Plugin for FLEXIcontent
 
-:::info Source
+:::info[Source]
 This page is generated from `plugins/flexicontent_fields/account_via_submit/account_via_submit.xml` and the official FLEXIcontent 5.x language files.
 :::
 

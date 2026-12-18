@@ -6,7 +6,7 @@ sidebar_position: 7
 
 Only the options specific to this view are listed below. All other options are described in [Category views — common options](./category-common.md).
 
-:::info Source
+:::info[Source]
 This page is generated from `site/views/category/tmpl/tags.xml` and the official FLEXIcontent 5.x language files.
 :::
 

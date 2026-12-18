@@ -9,8 +9,8 @@ Un **type de contenu** est un enregistrement de l’administration qui définit 
 
 Cette page décrit la procédure dans l’administration. Pour écrire le code PHP d’un nouveau type de champ, voir [Créer un type de champ](../fields/create-a-field-type.md).
 
-:::info Source
-Basé sur FLEXIcontent 5.3 (`master`, commit `5bc85a46712b32fae5845a134d48083f71a55419`), notamment `admin/models/forms/type.xml`, `admin/models/type.php`, `admin/tables/flexicontent_types.php`, `admin/views/type/view.html.php`, `admin/views/type/tmpl/default.php`, `admin/controllers/types.php` et `admin/access.xml`.
+:::info[Source]
+Basé sur FLEXIcontent 5.5 (`master`, commit `5bc85a46712b32fae5845a134d48083f71a55419`), notamment `admin/models/forms/type.xml`, `admin/models/type.php`, `admin/tables/flexicontent_types.php`, `admin/views/type/view.html.php`, `admin/views/type/tmpl/default.php`, `admin/controllers/types.php` et `admin/access.xml`.
 :::
 
 ## Avant de commencer

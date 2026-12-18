@@ -6,7 +6,7 @@ sidebar_position: 10
 
 Color field Plugin for FLEXIcontent
 
-:::info Source
+:::info[Source]
 This page is generated from `plugins/flexicontent_fields/color/color.xml` and the official FLEXIcontent 5.x language files.
 :::
 

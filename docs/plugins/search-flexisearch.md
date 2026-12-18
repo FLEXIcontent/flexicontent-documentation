@@ -8,7 +8,7 @@ FLEXIcontent provides plugins for search, routing, notifications, editor buttons
 
 > Search plugin for Joomla standard search view to search for flexicontent data: title, description, tags and text fields. **NOTE: You must turn off all other Article Content search plugins (content, not plugins for other type of site content)**.
 
-:::info Source
+:::info[Source]
 This page is generated from `plugins/search/flexisearch/flexisearch.xml` and the official FLEXIcontent 5.x language files.
 :::
 

@@ -6,7 +6,7 @@ sidebar_position: 11
 
 FLEXIcontent - Commentaires, un plugin de commentaire via les apps Disqus et Facebook pour la vue contenu
 
-:::info Source
+:::info[Source]
 Cette page est générée depuis `plugins/flexicontent_fields/comments/comments.xml` et les fichiers de langue officiels de FLEXIcontent 5.x.
 :::
 

@@ -6,7 +6,7 @@ sidebar_position: 2
 
 Options shared by all category-based menu item types: category, multi-category, author, tagged, favourites and my items.
 
-:::info Source
+:::info[Source]
 This page is generated from `site/views/category/tmpl/default.xml` and the official FLEXIcontent 5.x language files.
 :::
 

@@ -6,7 +6,7 @@ sidebar_position: 10
 
 
 
-:::info Source
+:::info[Source]
 This page is generated from `site/views/item/tmpl/form.xml` and the official FLEXIcontent 5.x language files.
 :::
 

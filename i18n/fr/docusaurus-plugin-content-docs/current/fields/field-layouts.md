@@ -7,8 +7,8 @@ sidebar_position: 3
 
 Un **layout de champ** contrôle le HTML d’un seul champ. Ce n’est pas la même chose qu’un modèle de contenu ou de catégorie : le modèle de contenu décide *où* un champ est affiché ; le layout de champ décide *comment sa valeur ou son champ de formulaire est rendu*.
 
-:::info Source
-Basé sur FLEXIcontent 5.3 (`master`, commit `5bc85a46712b32fae5845a134d48083f71a55419`), notamment `admin/helpers/fcfield/parentfield.php`, `admin/elements/fcfilelist.php`, `admin/elements/fclayout.php` et les layouts fournis dans `plugins/flexicontent_fields/*/tmpl/`.
+:::info[Source]
+Basé sur FLEXIcontent 5.5 (`master`, commit `5bc85a46712b32fae5845a134d48083f71a55419`), notamment `admin/helpers/fcfield/parentfield.php`, `admin/elements/fcfilelist.php`, `admin/elements/fclayout.php` et les layouts fournis dans `plugins/flexicontent_fields/*/tmpl/`.
 :::
 
 :::tip

@@ -8,7 +8,7 @@ description: Use Batch to update/copy/move items, set custom field values, and l
 
 **Audience**: administrators and content managers.  
 **Time**: 10 minutes.  
-**New in 5.3**: batch processing can set custom field values; author limits can be fixed independently of the “Override category configuration” option and include/exclude subcategories.
+**New in 5.5**: batch processing can set custom field values; author limits can be fixed independently of the “Override category configuration” option and include/exclude subcategories.
 
 ## 1. Process multiple items at once
 
@@ -22,11 +22,11 @@ description: Use Batch to update/copy/move items, set custom field values, and l
 5. Set common options: copy prefix/suffix and count, language, state, type, access, main/secondary category, tags.
 6. Launch the processing.
 
-:::warning Move rights
+:::warning[Move rights]
 **Move** refuses items you do not have the right to edit. A copy may be allowed for non-editable items depending on the `copytask_allow_uneditable` setting, but a move never is. Skipped items are counted in the final message (`FLEXI_ROWS_SKIPPED`).
 :::
 
-## 2. Set custom field values in batch (new in 5.3)
+## 2. Set custom field values in batch (new in 5.5)
 
 In the **Batch** window, open the **Custom fields** section:
 
@@ -60,7 +60,7 @@ These settings apply to a **Category** menu item using the **author** layout.
    - **Max author items per category** (`author_limit_per_cat`): maximum per category (`0` = unlimited). The first items according to list order are kept; an item assigned to several categories is counted only once.
 5. Save the menu and display the corresponding page.
 
-### Behavior (5.3)
+### Behavior (5.5)
 
 - Limits apply **only** to the `author` layout, not to other category views.
 - They are read from menu parameters even when **Override category configuration** is disabled.

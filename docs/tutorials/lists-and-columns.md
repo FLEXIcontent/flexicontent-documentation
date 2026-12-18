@@ -8,7 +8,7 @@ description: Hide, resize, reorder and sort columns in FLEXIcontent manager tabl
 
 **Audience**: editors, content managers and administrators.  
 **Time**: 5 minutes.  
-**New in 5.3**: the same column tools are available in 11 managers, with resizing, reordering and a context menu.
+**New in 5.5**: the same column tools are available in 11 managers, with resizing, reordering and a context menu.
 
 All FLEXIcontent managers display results as a table: **Items**, **Categories**, **Fields**, **Tags**, **File manager**, **Types**, **Templates**, **Groups**, **Users**, **Search** and **Reviews**. You can adapt each table to your workflow.
 
@@ -39,7 +39,7 @@ Close the box with **Escape** or by clicking outside.
 
 Tooltip labels are: **Drag to move the column**, **Hide column**, **Show column**, **Fit width to content**.
 
-:::note Limits
+:::note[Limits]
 The checkbox column (`cb`) always stays first and cannot be hidden. The **Title** column cannot be hidden either. The minimum column width is 48 px.
 :::
 
@@ -71,11 +71,11 @@ To start over: **Reset widths** (no reload) or **Reset columns** (reload).
 
 Click a header to sort the list (for example `Created`, `Hits` or `Rating`). The button next to the **Title** header clears the current search; the one next to **Status** clears the state filter.
 
-### Category and tag counters (new in 5.3)
+### Category and tag counters (new in 5.5)
 
 In **Categories** and **Tags** columns, a blue badge shows the total number of linked items. Click it to filter the list immediately on that category or tag.
 
-:::warning Counter scope
+:::warning[Counter scope]
 This counter reflects **all** items in the category or tag, regardless of the active list filters. The filter applied by the badge uses the `ALL` state.
 :::
 
@@ -93,7 +93,7 @@ The **Skip columns** setting permanently hides some columns (`Language`, `Associ
 
 The **Columns** button gives access to all manager columns: `Num`, `ID`, `Thumb`, `Title`, `Custom 1`, `Custom 2`, `State`, `Access`, `Language`, `Size`, `Hits`, `URL secure`, `Download stamping`, `Usage`, `Items`, `Uploader`, `Upload time`, `E-storage`, `Remove`.
 
-### Custom 1 / Custom 2 columns (new in 5.3)
+### Custom 1 / Custom 2 columns (new in 5.5)
 
 These columns exist only if the corresponding property is enabled, globally or in at least one File field. Their label comes from configuration; if fields use different labels, the column appears as **Custom 1** / **Custom 2** with a tooltip listing them.
 

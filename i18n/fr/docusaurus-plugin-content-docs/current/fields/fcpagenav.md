@@ -8,7 +8,7 @@ Plugin de champ de navigation de page pour FLEXIcontent
 
 *Plugin : `fcpagenav` — Navigation*
 
-:::info Source
+:::info[Source]
 Cette page est générée depuis `plugins/flexicontent_fields/fcpagenav/fcpagenav.xml` et les fichiers de langue officiels de FLEXIcontent 5.x.
 :::
 

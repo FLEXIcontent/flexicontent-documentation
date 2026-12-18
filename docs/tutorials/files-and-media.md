@@ -8,7 +8,7 @@ description: Use the file manager, My Files picker, Uppy uploads, previews, cust
 
 **Audience**: editors, content managers and administrators.  
 **Time**: 15 minutes.  
-**New in 5.3**: drag-and-drop with Uppy, PDF/Office previews in the upload window, JA6-style “My Files” library, custom columns and per-group download quotas.
+**New in 5.5**: drag-and-drop with Uppy, PDF/Office previews in the upload window, JA6-style “My Files” library, custom columns and per-group download quotas.
 
 FLEXIcontent manages media at three levels:
 
@@ -105,7 +105,7 @@ From a manager or picker row, click **Edit**. The form lets you set:
 
 Each property can be hidden in **Configuration > File editor**. The path is reserved to users with `flexicontent.editfileproperties` and is hidden by default.
 
-### Custom 1 / Custom 2 properties (new in 5.3)
+### Custom 1 / Custom 2 properties (new in 5.5)
 
 Enable them globally in **Configuration > File editor > Custom 1 / Custom 2**, or only on a File field. You can define their label, display it, choose a default value and the textarea height.
 
@@ -128,7 +128,7 @@ GLightbox is initialized once per page for all `.fcfile_glightbox` links. Keyboa
 
 Media field actions are unified: **Upload** (`FLEXI_MEDIA_ACTION_UPLOAD`), **My Files**, **URL**, **Edit**, **Clear**, **Fetch**. The **SharedMedia** field manages remote media (YouTube, Vimeo, Dailymotion, embed): it does not use the file manager.
 
-## 6. Limit downloads per group (new in 5.3)
+## 6. Limit downloads per group (new in 5.5)
 
 1. Open **Configuration > Download limits**.
 2. Enable **Download limit** (`dl_limit_enable`).
@@ -143,7 +143,7 @@ Media field actions are unified: **Upload** (`FLEXI_MEDIA_ACTION_UPLOAD`), **My 
 
 `core.admin` users are never limited. If a user belongs to several groups, the most generous quota applies. Logs are kept in `#__flexicontent_download_log`.
 
-:::warning Download, not view
+:::warning[Download, not view]
 The quota only applies to **download**, not to file viewing. The affected button is disabled with `aria-disabled="true"` and a modal explains the block.
 :::
 

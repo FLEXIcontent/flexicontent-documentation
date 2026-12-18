@@ -8,7 +8,7 @@ description: Utiliser le gestionnaire de fichiers, le sélecteur Mes fichiers, U
 
 **Public** : rédacteurs, responsables de contenu et administrateurs.
 **Durée** : 15 minutes.
-**Nouveau en 5.3** : retour du glisser-déposer avec Uppy, aperçus PDF/Office dans la fenêtre d'envoi, bibliothèque « Mes fichiers » au style JA6, colonnes personnalisées et quotas de téléchargement par groupe.
+**Nouveau en 5.5** : retour du glisser-déposer avec Uppy, aperçus PDF/Office dans la fenêtre d'envoi, bibliothèque « Mes fichiers » au style JA6, colonnes personnalisées et quotas de téléchargement par groupe.
 
 FLEXIcontent gère les médias à trois niveaux :
 
@@ -109,7 +109,7 @@ Depuis une ligne du gestionnaire ou du sélecteur, cliquez sur **Edit**. Le form
 
 Chaque propriété peut être masquée dans **Configuration > File editor**. Le chemin est réservé aux utilisateurs disposant de `flexicontent.editfileproperties` et est masqué par défaut.
 
-### Propriétés personnalisées Custom 1 / Custom 2 (nouveau en 5.3)
+### Propriétés personnalisées Custom 1 / Custom 2 (nouveau en 5.5)
 
 Activez-les globalement dans **Configuration > File editor > Custom 1 / Custom 2**, ou uniquement sur un champ File. Vous pouvez définir leur libellé, l'afficher, choisir une valeur par défaut et le nombre de lignes de la zone de texte.
 
@@ -134,7 +134,7 @@ Les actions des champs média sont unifiées : **Envoyer** (`FLEXI_MEDIA_ACTION_
 
 ---
 
-## 6. Limiter les téléchargements par groupe (nouveau en 5.3)
+## 6. Limiter les téléchargements par groupe (nouveau en 5.5)
 
 1. Ouvrez **Configuration > Download limits**.
 2. Activez **Download limit** (`dl_limit_enable`).

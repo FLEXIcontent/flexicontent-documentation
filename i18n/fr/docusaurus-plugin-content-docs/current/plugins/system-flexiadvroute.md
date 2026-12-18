@@ -8,7 +8,7 @@ FLEXIcontent fournit des plugins pour la recherche, le routage, les notification
 
 > Plugin système pour le routage avancé de FLEXIcontent
 
-:::info Source
+:::info[Source]
 Cette page est générée depuis `plugins/system/flexiadvroute/flexiadvroute.xml` et les fichiers de langue officiels de FLEXIcontent 5.x.
 :::
 

@@ -6,7 +6,7 @@ sidebar_position: 38
 
 Toolbar Field for FLEXIcontent
 
-:::info Source
+:::info[Source]
 This page is generated from `plugins/flexicontent_fields/toolbar/toolbar.xml` and the official FLEXIcontent 5.x language files.
 :::
 

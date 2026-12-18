@@ -8,7 +8,7 @@ Item Form CORE property placer Plugin for FLEXIcontent. This field is used to de
 
 *Plugin : `coreprops` — CORE property*
 
-:::info Source
+:::info[Source]
 This page is generated from `plugins/flexicontent_fields/coreprops/coreprops.xml` and the official FLEXIcontent 5.x language files.
 :::
 
