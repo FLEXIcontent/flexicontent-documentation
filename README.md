@@ -17,6 +17,33 @@ Le service DDEV (`http://flexi-documentation.ddev.site:2999`, ou HTTPS sur le po
 ddev exec --dir /var/www/html/website npm run build
 ```
 
+## Déploiement depuis un commit de `main`
+
+Le site est configuré avec `url: https://flexicontent.org` et `baseUrl: /_documentation_notes/`. Les fichiers de `build/` doivent donc être copiés **directement dans le dossier servi sous `/_documentation_notes/`** (pas dans un sous-dossier `_documentation_notes`).
+
+Après avoir poussé le commit sur `main`, construire le site depuis ce commit sans toucher à la copie de travail :
+
+```bash
+tools/deploy-from-commit.sh main
+# ou un commit précis :
+tools/deploy-from-commit.sh c512cdd
+```
+
+Le script extrait le commit dans `~/www/flexi-documentation/build-from-commit-<sha>/`, lance le build Docusaurus via DDEV (anglais + français) et affiche le chemin du `build/` obtenu. La copie vers le serveur reste manuelle :
+
+```bash
+rsync -av ~/www/flexi-documentation/build-from-commit-<sha>/build/ user@host:/var/www/html/_documentation_notes/
+# ajouter --delete pour supprimer les fichiers qui ne sont plus dans le build
+```
+
+Le script accepte aussi une destination rsync en deuxième argument et `--delete` en troisième :
+
+```bash
+tools/deploy-from-commit.sh main user@host:/var/www/html/_documentation_notes/ --delete
+```
+
+> **Note** : un `git push` sur `main` ne déclenche pas encore de déploiement automatique : il n'y a pas de GitHub Actions dans ce dépôt. Le script utilise l'état de `main` au moment où tu le lances.
+
 ## Traduction française de repli
 
 Les pages FR sont générées depuis les manifestes XML et les fichiers de langue officiels. Lorsque ceux-ci ne contiennent pas de traduction, un mécanisme de repli traduit les titres, libellés, valeurs d'options, descriptions et noms de langues restés en anglais, sans modifier les identifiants techniques, les clés de langue ni le code. Les destinations des liens Markdown sont également protégées : traduire « Categories » en « Catégories » ne réécrit pas `../concepts/categories.md`.
